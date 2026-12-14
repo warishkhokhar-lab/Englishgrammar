@@ -1,0 +1,2729 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Smart Education Blog | સંપૂર્ણ અંગ્રેજી ગ્રામર & 400+ MCQ પ્રેક્ટિસ</title>
+  <style>
+    :root {
+      --bg-page: #f3f6fb;
+      --bg-card: #ffffff;
+      --bg-subtle: #eef2ff;
+      --bg-muted: #f1f5f9;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --primary: #4f46e5;
+      --primary-dark: #3730a3;
+      --primary-light: #e0e7ff;
+      --success: #059669;
+      --success-bg: #ecfdf5;
+      --success-border: #6ee7b7;
+      --danger: #dc2626;
+      --danger-bg: #fef2f2;
+      --danger-border: #fca5a5;
+      --warn: #d97706;
+      --warn-bg: #fffbeb;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.07);
+      --shadow-md: 0 6px 20px rgba(79, 70, 229, 0.10);
+      --radius: 14px;
+    }
+
+    body.dark {
+      --bg-page: #090d16;
+      --bg-card: #111827;
+      --bg-subtle: #1e1b4b;
+      --bg-muted: #1f2937;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: #1e293b;
+      --primary: #818cf8;
+      --primary-dark: #6366f1;
+      --primary-light: #1e1b4b;
+      --success: #34d399;
+      --success-bg: #064e3b;
+      --success-border: #059669;
+      --danger: #f87171;
+      --danger-bg: #7f1d1d;
+      --danger-border: #dc2626;
+      --warn: #fbbf24;
+      --warn-bg: #451a03;
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+      --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.45);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Noto Sans Gujarati', 'Shruti', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 12px;
+    }
+
+    /* Sticky Top Header */
+    .app-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 0 8px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #4f46e5, #7c3aed, #0ea5e9);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 10px rgba(79, 70, 229, 0.28);
+    }
+
+    .brand-text {
+      min-width: 0;
+    }
+
+    .brand-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .live-pill {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .theme-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-muted);
+      color: var(--text-main);
+      font-size: 16px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Main Mode Switcher Bar */
+    .mode-bar {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding-bottom: 10px;
+    }
+
+    .mode-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .mode-btn {
+      flex: 1 0 auto;
+      padding: 8px 13px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: var(--bg-muted);
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: inherit;
+      transition: all 0.18s ease;
+    }
+
+    .mode-btn.active {
+      background: linear-gradient(135deg, #4f46e5, #6d28d9);
+      color: #ffffff;
+      border-color: transparent;
+      font-weight: 800;
+      box-shadow: 0 3px 10px rgba(79, 70, 229, 0.25);
+    }
+
+    main {
+      flex: 1;
+      padding: 12px 0 30px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Sticky Compact Topic Navigator inside Study Notes */
+    .topic-nav-sticky {
+      position: sticky;
+      top: 96px;
+      z-index: 40;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 10px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .topic-top-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .topic-select {
+      flex: 1;
+      min-width: 0;
+      padding: 9px 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      font-size: 13px;
+      font-weight: 700;
+      font-family: inherit;
+    }
+
+    .practice-topic-cta {
+      flex-shrink: 0;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: none;
+      background: linear-gradient(135deg, #059669, #0d9488);
+      color: #ffffff;
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: inherit;
+    }
+
+    .horizontal-pills {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      white-space: nowrap;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+    }
+
+    .horizontal-pills::-webkit-scrollbar {
+      display: none;
+    }
+
+    .topic-pill {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-muted);
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: inherit;
+    }
+
+    .topic-pill.active {
+      background: #4f46e5;
+      color: #ffffff;
+      border-color: #4f46e5;
+      font-weight: 800;
+    }
+
+    /* Topic Explanation Hero & Card */
+    .topic-hero {
+      background: linear-gradient(135deg, #4f46e5, #6d28d9, #1d4ed8);
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .chapter-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.22);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .topic-hero h2 {
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 1.35;
+    }
+
+    .topic-hero p {
+      font-size: 12.5px;
+      opacity: 0.94;
+      margin-top: 4px;
+    }
+
+    .notes-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      font-size: 14px;
+    }
+
+    .notes-card h3 {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--primary);
+      margin: 16px 0 8px;
+    }
+
+    .notes-card h3:first-child {
+      margin-top: 0;
+    }
+
+    .notes-card p {
+      margin-bottom: 10px;
+    }
+
+    .rule-box {
+      background: var(--bg-subtle);
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 12px;
+      margin: 10px 0;
+    }
+
+    .notes-card ul {
+      padding-left: 18px;
+      margin-top: 6px;
+    }
+
+    .notes-card li {
+      margin-bottom: 8px;
+    }
+
+    /* Styled Grammar Formula Chips (Zero raw +, ->, V1, V2, V3) */
+    .formula-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 11px;
+      margin: 8px 0;
+    }
+
+    .formula-label {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-right: 4px;
+    }
+
+    .chip-sub {
+      display: inline-block;
+      background: #e0e7ff;
+      color: #3730a3;
+      border: 1px solid #c7d2fe;
+      padding: 3px 9px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .chip-verb {
+      display: inline-block;
+      background: #d1fae5;
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+      padding: 3px 9px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .chip-obj {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fde68a;
+      padding: 3px 9px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    body.dark .chip-sub {
+      background: #1e1b4b;
+      color: #c7d2fe;
+      border-color: #3730a3;
+    }
+
+    body.dark .chip-verb {
+      background: #064e3b;
+      color: #a7f3d0;
+      border-color: #047857;
+    }
+
+    body.dark .chip-obj {
+      background: #451a03;
+      color: #fde68a;
+      border-color: #b45309;
+    }
+
+    .chip-plus {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--text-muted);
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin: 10px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      text-align: left;
+    }
+
+    th {
+      background: #4f46e5;
+      color: #ffffff;
+      padding: 9px 10px;
+      font-weight: 800;
+    }
+
+    td {
+      padding: 8px 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .speak-mini {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--primary-light);
+      color: var(--primary);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 1px 8px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+
+    .chapter-nav-footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .nav-btn {
+      padding: 10px 14px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-main);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .nav-btn.primary {
+      background: #4f46e5;
+      color: #ffffff;
+      border-color: #4f46e5;
+    }
+
+    .nav-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    /* Quiz View Styling */
+    .quiz-controls {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .f-pill {
+      padding: 6px 11px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg-muted);
+      color: var(--text-main);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .f-pill.active {
+      background: #4f46e5;
+      color: #ffffff;
+      border-color: #4f46e5;
+    }
+
+    .quiz-filter-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    @media (min-width: 640px) {
+      .quiz-filter-grid {
+        grid-template-columns: 2fr 1.5fr 1fr;
+      }
+      .brand-title {
+        font-size: 19px;
+      }
+      .topic-hero h2 {
+        font-size: 22px;
+      }
+      .notes-card {
+        padding: 22px;
+        font-size: 15px;
+      }
+    }
+
+    .input-ctrl {
+      width: 100%;
+      padding: 9px 11px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-muted);
+      color: var(--text-main);
+      font-size: 13px;
+      font-weight: 600;
+      font-family: inherit;
+    }
+
+    .quiz-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 14px;
+    }
+
+    .q-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .q-badge {
+      background: #4f46e5;
+      color: #ffffff;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .q-cat {
+      background: var(--bg-subtle);
+      color: var(--primary);
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+
+    .q-tools {
+      display: flex;
+      gap: 6px;
+    }
+
+    .tool-btn {
+      padding: 5px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-muted);
+      color: var(--text-main);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .tool-btn.bookmarked {
+      background: var(--warn-bg);
+      color: var(--warn);
+      border-color: var(--warn);
+    }
+
+    .q-text {
+      font-size: 16.5px;
+      font-weight: 800;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .options-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .options-list {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .opt-btn {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      text-align: left;
+      padding: 12px;
+      border-radius: 12px;
+      border: 2px solid var(--border);
+      background: var(--bg-muted);
+      color: var(--text-main);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: border-color 0.15s ease;
+    }
+
+    .opt-btn:hover {
+      border-color: var(--primary);
+    }
+
+    .opt-btn.correct {
+      background: var(--success-bg);
+      border-color: var(--success);
+      color: var(--text-main);
+    }
+
+    .opt-btn.wrong {
+      background: var(--danger-bg);
+      border-color: var(--danger);
+      color: var(--text-main);
+    }
+
+    .opt-btn.dimmed {
+      opacity: 0.65;
+    }
+
+    .opt-letter {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .opt-btn.correct .opt-letter {
+      background: var(--success);
+      color: #ffffff;
+      border-color: var(--success);
+    }
+
+    .opt-btn.wrong .opt-letter {
+      background: var(--danger);
+      color: #ffffff;
+      border-color: var(--danger);
+    }
+
+    .exp-box {
+      padding: 13px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+      font-size: 13.5px;
+    }
+
+    .exp-box.right {
+      background: var(--success-bg);
+      border-color: var(--success-border);
+    }
+
+    .exp-box.wrong {
+      background: var(--danger-bg);
+      border-color: var(--danger-border);
+    }
+
+    .exp-title {
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .q-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Palette */
+    .palette-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+    }
+
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(36px, 1fr));
+      gap: 6px;
+      max-height: 150px;
+      overflow-y: auto;
+      margin-top: 10px;
+      padding: 2px;
+    }
+
+    .pal-btn {
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-muted);
+      color: var(--text-main);
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .pal-btn.pal-right {
+      background: var(--success);
+      color: #ffffff;
+      border-color: var(--success);
+    }
+
+    .pal-btn.pal-wrong {
+      background: var(--danger);
+      color: #ffffff;
+      border-color: var(--danger);
+    }
+
+    .pal-btn.pal-current {
+      outline: 2px solid var(--primary);
+      font-weight: 800;
+    }
+
+    /* Custom Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.65);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      max-width: 420px;
+      width: 100%;
+      padding: 20px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    .modal-box h3 {
+      font-size: 17px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .modal-box p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      white-space: pre-line;
+    }
+
+    .modal-btns {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    footer {
+      background: var(--bg-card);
+      border-top: 1px solid var(--border);
+      padding: 16px 12px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    footer strong {
+      color: var(--primary);
+    }
+
+    /* Live 5-Minute Demo Timer Pill */
+    .demo-timer-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: linear-gradient(135deg, #fef3c7, #fde68a);
+      color: #92400e;
+      border: 1px solid #f59e0b;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 800;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(245, 158, 11, 0.22);
+    }
+
+    .demo-timer-pill.urgent {
+      background: linear-gradient(135deg, #fee2e2, #fecaca);
+      color: #991b1b;
+      border-color: #ef4444;
+      animation: demoPulse 1s infinite;
+    }
+
+    @keyframes demoPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.04); }
+    }
+
+    /* Full-Screen Non-Dismissible Demo Lock Screen */
+    .demo-lock-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 999999;
+      background: linear-gradient(160deg, #0f172a 0%, #1e1b4b 55%, #312e81 100%);
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      overflow-y: auto;
+    }
+
+    .demo-lock-screen.hidden {
+      display: none !important;
+    }
+
+    .lock-card {
+      width: 100%;
+      max-width: 480px;
+      background: #ffffff;
+      color: #0f172a;
+      border-radius: 22px;
+      padding: 22px 18px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
+      border: 2px solid #6366f1;
+      text-align: center;
+      margin: auto;
+    }
+
+    .lock-icon-badge {
+      width: 64px;
+      height: 64px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #ef4444, #dc2626);
+      color: #ffffff;
+      font-size: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 12px;
+      box-shadow: 0 10px 24px rgba(220, 38, 38, 0.35);
+    }
+
+    .lock-brand-tag {
+      display: inline-block;
+      background: #eef2ff;
+      color: #4338ca;
+      border: 1px solid #c7d2fe;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .lock-title {
+      font-size: 20px;
+      font-weight: 900;
+      color: #0f172a;
+      line-height: 1.3;
+      margin-bottom: 6px;
+    }
+
+    .lock-desc {
+      font-size: 13px;
+      color: #475569;
+      margin-bottom: 14px;
+      line-height: 1.55;
+    }
+
+    .lock-features-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 12px 14px;
+      text-align: left;
+      margin-bottom: 16px;
+    }
+
+    .lock-features-title {
+      font-size: 13px;
+      font-weight: 800;
+      color: #3730a3;
+      margin-bottom: 8px;
+      border-bottom: 1px dashed #cbd5e1;
+      padding-bottom: 5px;
+    }
+
+    .lock-feature-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 12.5px;
+      color: #1e293b;
+    }
+
+    .lock-feature-list li {
+      margin-bottom: 6px;
+      line-height: 1.45;
+      font-weight: 600;
+    }
+
+    .lock-feature-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .wa-buy-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 14px;
+      border: none;
+      background: linear-gradient(135deg, #25d366, #128c7e);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(37, 211, 102, 0.35);
+      transition: transform 0.15s ease;
+    }
+
+    .wa-buy-btn:active {
+      transform: scale(0.98);
+    }
+
+    .lock-note {
+      margin-top: 10px;
+      font-size: 11.5px;
+      color: #64748b;
+      font-weight: 600;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- TOP BRANDING & NAVIGATION HEADER -->
+  <header class="app-header">
+    <div class="container">
+      <div class="header-top">
+        <div class="brand">
+          <div class="brand-logo">SE</div>
+          <div class="brand-text">
+            <div class="brand-title">Smart Education Blog</div>
+            <div class="brand-sub">સ્માર્ટ એજ્યુકેશન બ્લોગ • સંપૂર્ણ અંગ્રેજી ગ્રામર &amp; 400+ MCQ પ્રેક્ટિસ</div>
+          </div>
+        </div>
+        <div class="header-actions">
+          <div class="demo-timer-pill" id="demoTimerPill" title="ફ્રી ડેમો સમય">
+            ⏳ ડેમો: <span id="demoTimerText">05:00</span>
+          </div>
+          <div class="live-pill" title="તમારો લાઈવ સ્કોર">
+            <span>✔ <span id="statCorrectTop">0</span></span>
+            <span>|</span>
+            <span>🎯 <span id="statAccuracyTop">0%</span></span>
+          </div>
+          <button class="theme-btn" id="themeBtn" onclick="toggleTheme()" aria-label="Theme Switch">🌙</button>
+        </div>
+      </div>
+
+      <!-- 4 Main Mode Tabs -->
+      <nav class="mode-bar" aria-label="મુખ્ય વિભાગો">
+        <button class="mode-btn active" id="tabNotes" onclick="switchMode('notes')">📖 ગ્રામર સમજૂતી (23)</button>
+        <button class="mode-btn" id="tabPractice" onclick="switchMode('practice')">✍️ 400+ MCQ પ્રેક્ટિસ (<span id="totalMcqLabel">410</span>)</button>
+        <button class="mode-btn" id="tabMock" onclick="switchMode('mock')">🎯 50-MCQ મોક ટેસ્ટ</button>
+        <button class="mode-btn" id="tabReview" onclick="switchMode('review')">⭐ બુકમાર્ક &amp; રિવિઝન (<span id="bmTopCount">0</span>)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== VIEW 1: STUDY NOTES WITH STICKY HORIZONTAL TABS ==================== -->
+    <section id="notesView">
+      <div class="topic-nav-sticky">
+        <div class="topic-top-row">
+          <select id="topicDropdown" class="topic-select" onchange="selectTopic(Number(this.value))" aria-label="ગ્રામર પ્રકરણ પસંદ કરો"></select>
+          <button class="practice-topic-cta" onclick="practiceThisTopic()">✍️ આ ટોપિકના MCQ</button>
+        </div>
+        <div class="horizontal-pills" id="horizontalTabs"></div>
+      </div>
+
+      <div class="topic-hero">
+        <span class="chapter-badge" id="chapterBadge">પ્રકરણ 1 / 23</span>
+        <h2 id="topicTitle">1. Basic Words &amp; Pronouns</h2>
+        <p id="topicSubtitle">મૂળભૂત શબ્દો, સર્વનામો અને વિભક્તિ કોષ્ટક</p>
+      </div>
+
+      <article class="notes-card" id="topicBody"></article>
+
+      <div class="chapter-nav-footer">
+        <button class="nav-btn" id="prevChapBtn" onclick="stepChapter(-1)">⬅️ અગાઉનું પ્રકરણ</button>
+        <button class="nav-btn primary" onclick="practiceThisTopic()">✍️ MCQ પ્રેક્ટિસ કરો</button>
+        <button class="nav-btn" id="nextChapBtn" onclick="stepChapter(1)">આગળનું પ્રકરણ ➡️</button>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: MCQ PRACTICE & MOCK ENGINE ==================== -->
+    <section id="quizView" class="hidden">
+      <div class="quiz-controls">
+        <div class="filter-pills">
+          <button class="f-pill active" id="fAll" onclick="setQuizSubMode('all')">📚 બધા પ્રશ્નો</button>
+          <button class="f-pill" id="fMock" onclick="setQuizSubMode('mock50')">⏱️ 50 મોક ટેસ્ટ</button>
+          <button class="f-pill" id="fWrong" onclick="setQuizSubMode('wrong')">❌ ખોટા (<span id="wrongCount">0</span>)</button>
+          <button class="f-pill" id="fBm" onclick="setQuizSubMode('bookmarked')">⭐ બુકમાર્ક (<span id="bmCount">0</span>)</button>
+        </div>
+
+        <div class="quiz-filter-grid">
+          <select id="quizTopicSelect" class="input-ctrl" onchange="applyFilters()" aria-label="ટોપિક ફિલ્ટર">
+            <option value="ALL">તમામ 23 ગ્રામર ટોપિક્સ (All Topics)</option>
+          </select>
+          <input type="text" id="quizSearchInput" class="input-ctrl" oninput="applyFilters()" placeholder="🔍 પ્રશ્ન કે શબ્દ શોધો..." />
+          <button class="nav-btn" onclick="askResetProgress()">🔄 સ્કોર રીસેટ</button>
+        </div>
+      </div>
+
+      <div class="quiz-card" id="quizCard">
+        <div class="q-meta">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+            <span class="q-badge" id="qNumBadge">પ્રશ્ન 1 / 410</span>
+            <span class="q-cat" id="qCatBadge">Topic</span>
+          </div>
+          <div class="q-tools">
+            <button class="tool-btn" onclick="speakQuestion()">🔊 સાંભળો</button>
+            <button class="tool-btn" id="bmToggleBtn" onclick="toggleBookmark()">☆ બુકમાર્ક</button>
+          </div>
+        </div>
+
+        <div class="q-text" id="qText">Loading...</div>
+        <div class="options-list" id="optionsList"></div>
+
+        <div class="exp-box hidden" id="expBox">
+          <div class="exp-title" id="expTitle">સમજૂતી:</div>
+          <div id="expBody"></div>
+        </div>
+
+        <div class="q-footer">
+          <button class="nav-btn" id="prevQBtn" onclick="stepQuestion(-1)">⬅️ અગાઉનો પ્રશ્ન</button>
+          <button class="nav-btn primary hidden" id="mockResultBtn" onclick="showMockResult()">📊 પરિણામ જુઓ</button>
+          <button class="nav-btn primary" id="nextQBtn" onclick="stepQuestion(1)">આગળનો પ્રશ્ન ➡️</button>
+        </div>
+      </div>
+
+      <div class="palette-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:800;">
+          <span>🔢 પ્રશ્ન પેલેટ (ઝડપી પસંદગી)</span>
+          <span>✔ સાચા: <span id="statCorrect">0</span> | ઉકેલેલા: <span id="statAttempted">0</span></span>
+        </div>
+        <div class="palette-grid" id="paletteGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Custom Modal (No native alert/confirm) -->
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <div class="modal-box">
+      <h3 id="modalTitle">સૂચના</h3>
+      <p id="modalMsg"></p>
+      <div class="modal-btns" id="modalBtns"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p><strong>Smart Education Blog (સ્માર્ટ એજ્યુકેશન બ્લોગ)</strong></p>
+    <p>GPSC, GSSSB, તલાટી, ક્લાર્ક, PSI, TET/TAT અને ધોરણ 5 થી 12 ના વિદ્યાર્થીઓ માટે સંપૂર્ણ અંગ્રેજી વ્યાકરણ &amp; 400+ MCQ પ્રેક્ટિસ પોર્ટલ.</p>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // SAFE STORAGE & SPEECH HELPERS (Mobile WebView & Browser Safe)
+    // =========================================================================
+    function safeGet(key, fallback) {
+      try {
+        var val = window.localStorage.getItem(key);
+        return val !== null ? JSON.parse(val) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function safeSet(key, value) {
+      try {
+        window.localStorage.setItem(key, JSON.stringify(value));
+      } catch (e) {
+        // Ignore restricted WebView storage errors safely
+      }
+    }
+
+    function speakEnglish(text) {
+      try {
+        if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+          window.speechSynthesis.cancel();
+          var u = new SpeechSynthesisUtterance(text);
+          u.lang = 'en-US';
+          u.rate = 0.92;
+          window.speechSynthesis.speak(u);
+        }
+      } catch (e) {
+        // Ignore if WebView does not support TTS
+      }
+    }
+
+    function audioTag(sentence) {
+      var clean = sentence.replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+      return '<button type="button" class="speak-mini" data-say="' + clean + '" onclick="speakEnglish(this.getAttribute(\'data-say\'))">🔊</button>';
+    }
+
+    // Helper to build clean, styled Gujarati-English formula chips without raw +, ->, V1, V2, V3
+    function formulaRow(label, parts) {
+      var html = '<div class="formula-box">';
+      if (label) {
+        html += '<span class="formula-label">' + label + ':</span>';
+      }
+      for (var i = 0; i < parts.length; i++) {
+        if (i > 0) {
+          html += '<span class="chip-plus">અને</span>';
+        }
+        html += '<span class="' + parts[i].cls + '">' + parts[i].txt + '</span>';
+      }
+      html += '</div>';
+      return html;
+    }
+
+    // =========================================================================
+    // ALL 23 GRAMMAR CHAPTERS FROM THE PDF (CLEAN GUJARATI TERMINOLOGY & CHIPS)
+    // =========================================================================
+    var GRAMMAR_TOPICS = [
+      {
+        short: "1. Basic Words & Pronouns",
+        quizCat: "1. Basic Words & Pronouns",
+        title: "1. Basic Words & Pronouns (મૂળભૂત શબ્દો અને સર્વનામો)",
+        sub: "કર્તા વિભક્તિ, કર્મ વિભક્તિ અને સંબંધક સર્વનામોની સંપૂર્ણ સમજૂતી",
+        body:
+          '<h3>સર્વનામ વિભક્તિ કોષ્ટક (Pronoun Chart)</h3>' +
+          '<p>અંગ્રેજી વાક્ય રચના, Active-Passive Voice અને Direct-Indirect Speech શીખવા માટે નીચેનું સર્વનામ કોષ્ટક યાદ રાખવું ખૂબ જ જરૂરી છે:</p>' +
+          '<div class="table-wrap"><table><thead><tr><th>કર્તા વિભક્તિ (Subject)</th><th>ગુજરાતી અર્થ</th><th>કર્મ વિભક્તિ (Object)</th><th>સંબંધક (Possessive)</th></tr></thead><tbody>' +
+          '<tr><td><strong>I</strong></td><td>હું</td><td>Me (મને)</td><td>My / Mine (મારું)</td></tr>' +
+          '<tr><td><strong>We</strong></td><td>અમે / આપણે</td><td>Us (અમને)</td><td>Our / Ours (અમારું / આપણું)</td></tr>' +
+          '<tr><td><strong>You</strong></td><td>તું / તમે</td><td>You (તને / તમને)</td><td>Your / Yours (તારું / તમારું)</td></tr>' +
+          '<tr><td><strong>He</strong></td><td>તે (છોકરો / પુરુષ)</td><td>Him (તેને)</td><td>His (તેનું / તેની / તેનો)</td></tr>' +
+          '<tr><td><strong>She</strong></td><td>તે (છોકરી / સ્ત્રી)</td><td>Her (તેણીને)</td><td>Her / Hers (તેણીનું)</td></tr>' +
+          '<tr><td><strong>It</strong></td><td>તે (વસ્તુ / પ્રાણી)</td><td>It (તેને)</td><td>Its (તેનું)</td></tr>' +
+          '<tr><td><strong>They</strong></td><td>તેઓ</td><td>Them (તેઓને)</td><td>Their / Theirs (તેમનું)</td></tr>' +
+          '</tbody></table></div>' +
+          '<div class="rule-box"><strong>ઉદાહરણો:</strong><ul>' +
+          '<li>I am a boy. / Give this pen to <strong>me</strong>. (મને આ પેન આપો.) ' + audioTag("Give this pen to me.") + '</li>' +
+          '<li>He is Sunil. This is <strong>his</strong> ball. Call <strong>him</strong>. ' + audioTag("This is his ball.") + '</li>' +
+          '<li>They are players. <strong>Their</strong> team won. (તેમની ટીમ જીતી.) ' + audioTag("Their team won.") + '</li>' +
+          '</ul></div>'
+      },
+      {
+        short: "2. To Be (Am/Is/Are & Was/Were)",
+        quizCat: "2. To Be Forms",
+        title: "2. Am / Is / Are & Was / Were ('To Be' ના રૂપો)",
+        sub: "વર્તમાનકાળ ('છે') અને ભૂતકાળ ('હતો/હતી/હતું') માં કર્તા મુજબ ઉપયોગ",
+        body:
+          '<h3>A. Am / Is / Are (\'છે\' - વર્તમાનકાળ)</h3>' +
+          '<div class="rule-box"><ul>' +
+          '<li><strong>I સાથે am:</strong> I am a boy. (હું છોકરો છું.) ' + audioTag("I am a boy.") + '</li>' +
+          '<li><strong>He / She / It / એકવચન નામ સાથે is:</strong> He is Sunil. / She is Anita. / It is a table. ' + audioTag("She is Anita.") + '</li>' +
+          '<li><strong>We / You / They / બહુવચન નામ સાથે are:</strong> We are happy. / They are animals. ' + audioTag("We are happy.") + '</li>' +
+          '</ul></div>' +
+          '<h3>B. Was / Were (\'હતો / હતી / હતું\' - ભૂતકાળ)</h3>' +
+          '<div class="rule-box"><ul>' +
+          '<li><strong>I / He / She / It / એકવચન નામ સાથે was:</strong> I was there. / She was Dhara. / It was a toy. ' + audioTag("I was there.") + '</li>' +
+          '<li><strong>We / You / They / બહુવચન નામ સાથે were:</strong> We were at home. / They were children. ' + audioTag("We were at home.") + '</li>' +
+          '</ul></div>'
+      },
+      {
+        short: "3. Have / Has / Had",
+        quizCat: "3. Have / Has / Had",
+        title: "3. Have / Has / Had ('પાસે હોવું' - માલિકી દર્શાવવા)",
+        sub: "વર્તમાનકાળ અને ભૂતકાળમાં માલિકી અથવા સંબંધ દર્શાવતા રૂપો",
+        body:
+          '<p><strong>Have / Has / Had</strong> નો અર્થ <strong>"પાસે હોવું"</strong> એવો થાય છે. <strong>Have / Has</strong> વર્તમાનકાળમાં અને <strong>Had</strong> ભૂતકાળમાં વપરાય છે.</p>' +
+          '<div class="rule-box"><ul>' +
+          '<li><strong>I / We / You / They / બહુવચન (વર્તમાનકાળ) માટે Have:</strong> I have a pen. / We have food. ' + audioTag("I have a pen.") + '</li>' +
+          '<li><strong>He / She / It / એકવચન (વર્તમાનકાળ) માટે Has:</strong> He has a ball. / It has a tail. ' + audioTag("He has a ball.") + '</li>' +
+          '<li><strong>તમામ કર્તા (ભૂતકાળ) માટે Had:</strong> I had a pen. / She had a bat. / They had photos. ' + audioTag("They had photos.") + '</li>' +
+          '</ul></div>'
+      },
+      {
+        short: "4. Do / Does / Did",
+        quizCat: "4. Do / Does / Did",
+        title: "4. Do / Does / Did (સહાયક ક્રિયાપદો)",
+        sub: "સાદા વર્તમાનકાળ અને સાદા ભૂતકાળમાં વાક્યોને નકાર અથવા પ્રશ્નાર્થ બનાવવા",
+        body:
+          '<div class="rule-box"><strong>મહત્વનો નિયમ:</strong> જ્યારે વાક્યમાં <strong>Do / Does / Did</strong> નો ઉપયોગ થાય ત્યારે હંમેશા <strong>ક્રિયાપદનું મૂળરૂપ (Base Verb - To વિનાનું રૂપ)</strong> વપરાય છે.</div>' +
+          formulaRow("પ્રશ્નાર્થ રચના", [
+            { cls: "chip-verb", txt: "Do / Does / Did" },
+            { cls: "chip-sub", txt: "કર્તા (Subject)" },
+            { cls: "chip-verb", txt: "ક્રિયાપદનું મૂળરૂપ (Base Verb)" },
+            { cls: "chip-obj", txt: "અન્ય શબ્દો ?" }
+          ]) +
+          formulaRow("નકાર રચના", [
+            { cls: "chip-sub", txt: "કર્તા (Subject)" },
+            { cls: "chip-verb", txt: "Do / Does / Did + not" },
+            { cls: "chip-verb", txt: "ક્રિયાપદનું મૂળરૂપ (Base Verb)" },
+            { cls: "chip-obj", txt: "અન્ય શબ્દો" }
+          ]) +
+          '<ul>' +
+          '<li><strong>વર્તમાન (He / She / It / એકવચન માટે Does):</strong> He goes to school. પ્રશ્નાર્થ: <strong>Does he go</strong> to school? / નકાર: He <strong>does not go</strong> to school. ' + audioTag("Does he go to school?") + '</li>' +
+          '<li><strong>વર્તમાન (I / We / You / They / બહુવચન માટે Do):</strong> You read English. પ્રશ્નાર્થ: <strong>Do you read</strong> English? ' + audioTag("Do you read English?") + '</li>' +
+          '<li><strong>ભૂતકાળ (તમામ કર્તા માટે Did):</strong> I went to garden yesterday. પ્રશ્નાર્થ: <strong>Did I go</strong> to garden yesterday? / નકાર: I <strong>did not go</strong>. ' + audioTag("Did I go to garden yesterday?") + '</li>' +
+          '</ul>'
+      },
+      {
+        short: "5. WH Questions",
+        quizCat: "5. WH Questions",
+        title: "5. WH Questions (પ્રશ્નસૂચક શબ્દો)",
+        sub: "Who, When, Where, What, Which, Why, Whom, Whose, How નો ઉપયોગ",
+        body:
+          '<div class="table-wrap"><table><thead><tr><th>WH Word</th><th>ગુજરાતી અર્થ</th><th>શું જાણવા વપરાય?</th></tr></thead><tbody>' +
+          '<tr><td><strong>Who?</strong></td><td>કોણ?</td><td>ક્રિયા કરનાર કર્તા જાણવા</td></tr>' +
+          '<tr><td><strong>Whom?</strong></td><td>કોને?</td><td>કર્મ (વ્યક્તિ) જાણવા</td></tr>' +
+          '<tr><td><strong>Whose?</strong></td><td>કોનું / કોની / કોના?</td><td>માલિકી જાણવા</td></tr>' +
+          '<tr><td><strong>What?</strong></td><td>શું?</td><td>વસ્તુ, વ્યવસાય કે ક્રિયા જાણવા</td></tr>' +
+          '<tr><td><strong>Which?</strong></td><td>કયો / કઈ / કયું?</td><td>પસંદગી જાણવા</td></tr>' +
+          '<tr><td><strong>When?</strong></td><td>ક્યારે?</td><td>સમય જાણવા</td></tr>' +
+          '<tr><td><strong>Where?</strong></td><td>ક્યાં?</td><td>સ્થળ જાણવા</td></tr>' +
+          '<tr><td><strong>Why?</strong></td><td>શા માટે / કેમ?</td><td>કારણ કે હેતુ જાણવા</td></tr>' +
+          '<tr><td><strong>How?</strong></td><td>કેવી રીતે / કેમનું?</td><td>રીત કે સ્થિતિ જાણવા</td></tr>' +
+          '</tbody></table></div>' +
+          '<div class="rule-box"><strong>દરેક કાળ મુજબ ઉદાહરણો:</strong><ul>' +
+          '<li><strong>Who (સાદો વર્તમાન/ભૂતકાળ):</strong> <u>Sunil</u> saves trees. પ્રશ્ન: <strong>Who saves trees?</strong> / <u>Manish</u> called me. પ્રશ્ન: <strong>Who called you?</strong> ' + audioTag("Who saves trees?") + '</li>' +
+          '<li><strong>સાદો વર્તમાન:</strong> He lives <u>in Ahmedabad</u>. પ્રશ્ન: <strong>Where does he live?</strong> ' + audioTag("Where does he live?") + '</li>' +
+          '<li><strong>ચાલુ વર્તમાન:</strong> Shweta is reading a book. પ્રશ્ન: <strong>What is Shweta doing?</strong></li>' +
+          '<li><strong>સાદો ભૂતકાળ:</strong> Anil went there <u>by bus</u>. પ્રશ્ન: <strong>How did Anil go there?</strong></li>' +
+          '<li><strong>પૂર્ણ ભૂતકાળ:</strong> Students had completed homework. પ્રશ્ન: <strong>Who had completed homework?</strong></li>' +
+          '</ul></div>'
+      },
+      {
+        short: "6. All 12 Tenses (કાળ)",
+        quizCat: "6. All 12 Tenses",
+        title: "6. All 12 Tenses (બારેય કાળની સંપૂર્ણ સમજૂતી)",
+        sub: "વર્તમાનકાળ, ભૂતકાળ અને ભવિષ્યકાળના તમામ પ્રકારો, ઓળખ શબ્દો અને વાક્ય રચના",
+        body:
+          '<h3>A. વર્તમાનકાળ (Present Tenses)</h3>' +
+          '<div class="rule-box"><ul>' +
+          '<li><strong>1. Simple Present (સાદો વર્તમાનકાળ - Always, Daily, Everyday, Often):</strong> રોજની ટેવ અને સનાતન સત્ય માટે. I/We/You/They સાથે ક્રિયાપદનું મૂળરૂપ (play) અને He/She/It/એકવચન સાથે -s/-es વાળું રૂપ (plays). દા.ત., The sun <strong>rises</strong> in the east. ' + audioTag("The sun rises in the east.") + '</li>' +
+          '<li><strong>2. Present Continuous (ચાલુ વર્તમાનકાળ - Now, Look, Listen, At present):</strong> કર્તા સાથે am / is / are અને ક્રિયાપદનું -ing વાળું રૂપ. દા.ત., Shweta <strong>is reading</strong> a book now. ' + audioTag("Shweta is reading a book now.") + '</li>' +
+          '<li><strong>3. Present Perfect (પૂર્ણ વર્તમાનકાળ - Just, Already, Yet, Recently):</strong> કર્તા સાથે have / has અને ક્રિયાપદનું ભૂતકૃદંત (Past Participle). દા.ત., I <strong>have just written</strong> good stories.</li>' +
+          '<li><strong>4. Present Perfect Continuous (ચાલુ પૂર્ણ વર્તમાનકાળ - Since, For):</strong> કર્તા સાથે have/has been અને ક્રિયાપદનું -ing વાળું રૂપ. દા.ત., She <strong>has been living</strong> here since 2018.</li>' +
+          '</ul></div>' +
+          '<h3>B. ભૂતકાળ (Past Tenses)</h3>' +
+          '<div class="rule-box"><ul>' +
+          '<li><strong>5. Simple Past (સાદો ભૂતકાળ - Yesterday, ago, last week):</strong> કર્તા સાથે ક્રિયાપદનું ભૂતકાળનું રૂપ (Past Form). દા.ત., I <strong>went</strong> to garden yesterday. ' + audioTag("I went to garden yesterday.") + '</li>' +
+          '<li><strong>6. Past Continuous (ચાલુ ભૂતકાળ - At that time, while):</strong> કર્તા સાથે was / were અને ક્રિયાપદનું -ing વાળું રૂપ. દા.ત., Niral <strong>was coming</strong> at that time.</li>' +
+          '<li><strong>7. Past Perfect (પૂર્ણ ભૂતકાળ - Before, after):</strong> કર્તા સાથે had અને ક્રિયાપદનું ભૂતકૃદંત (Past Participle). દા.ત., Students <strong>had completed</strong> homework.</li>' +
+          '<li><strong>8. Past Perfect Continuous:</strong> કર્તા સાથે had been અને ક્રિયાપદનું -ing વાળું રૂપ.</li>' +
+          '</ul></div>' +
+          '<h3>C. ભવિષ્યકાળ (Future Tenses)</h3>' +
+          '<div class="rule-box"><ul>' +
+          '<li><strong>9. Simple Future (સાદો ભવિષ્યકાળ - Tomorrow, next week, soon):</strong> કર્તા સાથે will / shall અને ક્રિયાપદનું મૂળરૂપ (Base Verb). દા.ત., Rahul <strong>will come</strong> tomorrow. ' + audioTag("Rahul will come tomorrow.") + '</li>' +
+          '<li><strong>10. Future Continuous (ચાલુ ભવિષ્યકાળ):</strong> કર્તા સાથે will/shall be અને ક્રિયાપદનું -ing વાળું રૂપ.</li>' +
+          '<li><strong>11. Future Perfect (પૂર્ણ ભવિષ્યકાળ - By this time tomorrow):</strong> કર્તા સાથે will/shall have અને ક્રિયાપદનું ભૂતકૃદંત. દા.ત., Suresh <strong>will have completed</strong> his report by this time next week.</li>' +
+          '<li><strong>12. Future Perfect Continuous:</strong> કર્તા સાથે will/shall have been અને ક્રિયાપદનું -ing વાળું રૂપ.</li>' +
+          '</ul></div>'
+      },
+      {
+        short: "7. Modal Auxiliaries",
+        quizCat: "7. Modal Auxiliaries",
+        title: "7. Modal Auxiliaries (Should, Would, Can, Could, Must, Have to, May, Might)",
+        sub: "સહાયકારક ક્રિયાપદોની Active અને Passive વાક્ય રચના તથા ઉદાહરણો",
+        body:
+          formulaRow("Active રચના", [
+            { cls: "chip-sub", txt: "કર્તા (Subject)" },
+            { cls: "chip-verb", txt: "Modal Auxiliary" },
+            { cls: "chip-verb", txt: "ક્રિયાપદનું મૂળરૂપ (Base Verb)" },
+            { cls: "chip-obj", txt: "અન્ય શબ્દો" }
+          ]) +
+          formulaRow("Passive રચના", [
+            { cls: "chip-obj", txt: "કર્મ (Object)" },
+            { cls: "chip-verb", txt: "Modal + be" },
+            { cls: "chip-verb", txt: "ક્રિયાપદનું ભૂતકૃદંત (Past Participle)" },
+            { cls: "chip-sub", txt: "by + કર્તા" }
+          ]) +
+          '<div class="rule-box"><ul>' +
+          '<li><strong>1. Should (\'જોઈએ\' - નૈતિક ફરજ / સલાહ):</strong> We <strong>should go</strong> to the garden. / Passive: Trees <strong>should be planted</strong> by us. ' + audioTag("We should go to the garden.") + '</li>' +
+          '<li><strong>2. Would (કાલ્પનિક સ્થિતિ, ઈચ્છા, નમ્ર વિનંતી, ભૂતકાળની આદત):</strong> I <strong>would like</strong> to request you. / Ramesh <strong>would smoke</strong> when he was in college.</li>' +
+          '<li><strong>3. Can / Could (\'શકવું\' - શક્તિ / ક્ષમતા):</strong> Birds <strong>can fly</strong>. / Sunil <strong>could write</strong> history books. ' + audioTag("Birds can fly.") + '</li>' +
+          '<li><strong>4. Must (\'જ જોઈએ\' - અનિવાર્યતા / ફરજિયાત):</strong> He <strong>must work</strong> hard to get good marks. / Passive: Money <strong>must be paid</strong> by Ramesh.</li>' +
+          '<li><strong>5. Have to / Has to / Had to (ફરજ):</strong> I/We/You/They સાથે <strong>Have to</strong>, He/She/It સાથે <strong>Has to</strong> અને ભૂતકાળમાં <strong>Had to</strong> વપરાય. દા.ત., She <strong>has to join</strong> this course.</li>' +
+          '<li><strong>6. May / Might (\'કદાચ\' - સંભાવના, પરવાનગી, આશીર્વાદ):</strong> Rahul <strong>may come</strong> today. / <strong>May</strong> I take this pencil? ' + audioTag("Rahul may come today.") + '</li>' +
+          '</ul></div>'
+      },
+      {
+        short: "8. Conditional (If / Unless)",
+        quizCat: "8. Conditional (If / Unless)",
+        title: "8. Conditional Sentences (If / Unless - શરતી વાક્યો)",
+        sub: "જો...તો (If) અને જો...નહીં તો (Unless) ની ત્રણેય શરતી વાક્ય રચનાઓ",
+        body:
+          '<div class="rule-box"><ul>' +
+          '<li><strong>પ્રકાર 1 (ભવિષ્યની શક્ય શરત):</strong> <strong>If</strong> વાળા ઉપવાક્યમાં સાદો વર્તમાનકાળ અને મુખ્ય વાક્યમાં સાદો ભવિષ્યકાળ (will + ક્રિયાપદનું મૂળરૂપ) આવે.<br>' +
+          'દા.ત., Anita <strong>will get</strong> admission in college if she <strong>works</strong> hard. ' + audioTag("Anita will get admission in college if she works hard.") + '</li>' +
+          '<li><strong>પ્રકાર 2 (કાલ્પનિક શરત):</strong> <strong>If</strong> સાથે સાદો ભૂતકાળ (અથવા were) અને મુખ્ય વાક્યમાં <strong>would + ક્રિયાપદનું મૂળરૂપ</strong> આવે.<br>' +
+          'દા.ત., If I <strong>were</strong> a bird, I <strong>would fly</strong> in the sky.</li>' +
+          '<li><strong>પ્રકાર 3 (અશક્ય ભૂતકાળની શરત):</strong> <strong>If</strong> સાથે પૂર્ણ ભૂતકાળ (had + ભૂતકૃદંત) અને મુખ્ય વાક્યમાં <strong>would have + ભૂતકૃદંત</strong> આવે.</li>' +
+          '<li><strong>Unless (\'જો...નહીં તો\' = If...not):</strong> Unless વાળા ભાગમાં નકાર (not) મુકાતો નથી.<br>' +
+          'દા.ત., <strong>Unless</strong> you work hard, you will fail. ' + audioTag("Unless you work hard, you will fail.") + '</li>' +
+          '</ul></div>'
+      },
+      {
+        short: "9. Prepositions (તમામ 20)",
+        quizCat: "9. Prepositions",
+        title: "9. Prepositions (નામયોગી અવયવો - PDF ના તમામ 20 Prepositions)",
+        sub: "સ્થળ, સમય, દિશા અને સાધન દર્શાવતા Prepositions નો સચોટ ઉપયોગ",
+        body:
+          '<div class="table-wrap"><table><thead><tr><th>Preposition</th><th>અર્થ અને ઉપયોગ</th><th>ઉદાહરણ</th></tr></thead><tbody>' +
+          '<tr><td><strong>1. In</strong></td><td>માં, ની અંદર (સ્થિર)</td><td>Sunil is <u>in</u> the classroom.</td></tr>' +
+          '<tr><td><strong>2. Into</strong></td><td>માં, ની અંદર (બહારથી અંદર ગતિ)</td><td>Kamlesh is coming <u>into</u> classroom.</td></tr>' +
+          '<tr><td><strong>3. With</strong></td><td>વડે (સાધન) / ની સાથે</td><td>He cuts an apple <u>with</u> a knife.</td></tr>' +
+          '<tr><td><strong>4. Without</strong></td><td>વિના</td><td>I cannot write <u>without</u> a pen.</td></tr>' +
+          '<tr><td><strong>5. Of</strong></td><td>નો/ની/નું (સંબંધ / રોગથી મૃત્યુ)</td><td>Ankita died <u>of</u> cancer.</td></tr>' +
+          '<tr><td><strong>6. For</strong></td><td>ને માટે / કિંમત દર્શાવવા</td><td>Bhavana bought dress <u>for</u> Rs. 300.</td></tr>' +
+          '<tr><td><strong>7. From</strong></td><td>થી (સ્થળ/સમય/રોગથી પીડા)</td><td>I am suffering <u>from</u> fever.</td></tr>' +
+          '<tr><td><strong>8. By</strong></td><td>દ્વારા (વાહન કે વ્યક્તિ)</td><td>Dhara went there <u>by</u> bus.</td></tr>' +
+          '<tr><td><strong>9. Between</strong></td><td>વચ્ચે (ફક્ત બે વ્યક્તિ/વસ્તુ)</td><td>Yash is standing <u>between</u> Mitesh and Mita.</td></tr>' +
+          '<tr><td><strong>10. Among</strong></td><td>વચ્ચે (બે થી વધુ વ્યક્તિ/વસ્તુ)</td><td>Gandhiji stood <u>among</u> people.</td></tr>' +
+          '<tr><td><strong>11. Under</strong></td><td>નીચે, હેઠળ</td><td>The tiger is <u>under</u> a tree.</td></tr>' +
+          '<tr><td><strong>12. Behind</strong></td><td>પાછળ</td><td>The cat is <u>behind</u> that chair.</td></tr>' +
+          '<tr><td><strong>13. To</strong></td><td>નિશ્ચિત સ્થળ તરફ</td><td>He went <u>to</u> school.</td></tr>' +
+          '<tr><td><strong>14. At</strong></td><td>ચોક્કસ સમય અને નાનું સ્થળ</td><td>Kishan will come <u>at</u> 9 O\'clock.</td></tr>' +
+          '<tr><td><strong>15. Towards</strong></td><td>ની તરફ (દિશા)</td><td>She has gone <u>towards</u> market.</td></tr>' +
+          '<tr><td><strong>16. On</strong></td><td>ઉપર (સપાટીને અડીને)</td><td>Computer is <u>on</u> the table.</td></tr>' +
+          '<tr><td><strong>17. Over</strong></td><td>ઉપર (અંતર રાખીને / પુલ)</td><td>There is a bridge <u>over</u> the river.</td></tr>' +
+          '<tr><td><strong>18. Above</strong></td><td>ઉપર (લટકતું / હોદ્દામાં ઉપર)</td><td>The photo is <u>above</u> AC.</td></tr>' +
+          '<tr><td><strong>19. Beside</strong></td><td>બાજુમાં</td><td>She lives <u>beside</u> café coffee day.</td></tr>' +
+          '<tr><td><strong>20. Through</strong></td><td>માંથી (પસાર થવું)</td><td>Sunil passed <u>through</u> the tunnel.</td></tr>' +
+          '</tbody></table></div>'
+      },
+      {
+        short: "10. Infinitive & Causal Verbs",
+        quizCat: "10. Infinitive & Causal",
+        title: "10. Infinitive (To + મૂળરૂપ) & Causal Verbs (Make, Get, Have)",
+        sub: "ક્રિયાનો હેતુ દર્શાવતા Infinitive અને પ્રેરક ક્રિયાપદોની સમજૂતી",
+        body:
+          '<h3>A. Infinitive (To + ક્રિયાપદનું મૂળરૂપ)</h3>' +
+          '<div class="rule-box"><ul>' +
+          '<li>Kamal is working hard <strong>to get</strong> good marks. (સારા ગુણ મેળવવા માટે) ' + audioTag("Kamal is working hard to get good marks.") + '</li>' +
+          '<li>Sunita walked fast <strong>to catch</strong> the train. ' + audioTag("Sunita walked fast to catch the train.") + '</li>' +
+          '<li>I am happy <strong>to see</strong> him again. (વિશેષણ પછી to + મૂળરૂપ)</li>' +
+          '</ul></div>' +
+          '<h3>B. Causal Verbs (પ્રેરક ક્રિયાપદો - Make / Get / Have)</h3>' +
+          '<div class="rule-box"><ul>' +
+          '<li><strong>Make + વ્યક્તિ + ક્રિયાપદનું મૂળરૂપ (To વિનાનું):</strong> The teacher <strong>made</strong> the students <strong>write</strong> the essay. ' + audioTag("The teacher made the students write the essay.") + '</li>' +
+          '<li><strong>Get + વ્યક્તિ + to + ક્રિયાપદનું મૂળરૂપ:</strong> I <strong>got</strong> a mechanic <strong>to repair</strong> my car.</li>' +
+          '<li><strong>Get / Have + વસ્તુ + ક્રિયાપદનું ભૂતકૃદંત (Past Participle):</strong> I <strong>got</strong> my hair <strong>cut</strong> yesterday. ' + audioTag("I got my hair cut yesterday.") + '</li>' +
+          '</ul></div>'
+      },
+      {
+        short: "11. Active & Passive Voice",
+        quizCat: "11. Active & Passive Voice",
+        title: "11. Active Voice & Passive Voice (કર્તરી અને કર્મણિ પ્રયોગ)",
+        sub: "તમામ કાળ, નકાર, પ્રશ્નાર્થ અને Who/What વાક્યોની સંપૂર્ણ રચના",
+        body:
+          '<p>Active માંથી Passive બનાવતી વખતે કર્મ આગળ આવે છે અને કર્તા પાછળ <strong>by + કર્મ વિભક્તિ</strong> (I ➔ me, He ➔ him, She ➔ her, We ➔ us, They ➔ them) સાથે મુકાય છે.</p>' +
+          '<div class="table-wrap"><table><thead><tr><th>કાળ (Tense)</th><th>Passive વાક્ય રચના</th><th>ઉદાહરણ</th></tr></thead><tbody>' +
+          '<tr><td><strong>Simple Present</strong></td><td>કર્મ + am/is/are + ભૂતકૃદંત + by + કર્તા</td><td>Apples <strong>are eaten</strong> by her.</td></tr>' +
+          '<tr><td><strong>Present Continuous</strong></td><td>કર્મ + am/is/are + being + ભૂતકૃદંત + by + કર્તા</td><td>A picture <strong>is being painted</strong> by him.</td></tr>' +
+          '<tr><td><strong>Present Perfect</strong></td><td>કર્મ + have/has + been + ભૂતકૃદંત + by + કર્તા</td><td>The movie <strong>has been watched</strong> by Ankita.</td></tr>' +
+          '<tr><td><strong>Simple Past</strong></td><td>કર્મ + was/were + ભૂતકૃદંત + by + કર્તા</td><td>Bananas <strong>were eaten</strong> by him.</td></tr>' +
+          '<tr><td><strong>Past Continuous</strong></td><td>કર્મ + was/were + being + ભૂતકૃદંત + by + કર્તા</td><td>Dinner <strong>was being served</strong> by servant.</td></tr>' +
+          '<tr><td><strong>Past Perfect</strong></td><td>કર્મ + had + been + ભૂતકૃદંત + by + કર્તા</td><td>A new camera <strong>had been bought</strong> by her.</td></tr>' +
+          '<tr><td><strong>Simple Future</strong></td><td>કર્મ + will/shall + be + ભૂતકૃદંત + by + કર્તા</td><td>A car <strong>will be driven</strong> by me.</td></tr>' +
+          '<tr><td><strong>Who વાક્યો</strong></td><td>By whom + સહાયક ક્રિયાપદ + કર્મ + ભૂતકૃદંત?</td><td><strong>By whom was</strong> the window broken?</td></tr>' +
+          '</tbody></table></div>'
+      },
+      {
+        short: "12. Indefinite Pronouns & Quantifiers",
+        quizCat: "12. Indefinite Pronouns",
+        title: "12. Indefinite Pronouns & How many / How much",
+        sub: "All, Many, Some, Someone, Much, Nobody, None, Each, Any, Little/Few",
+        body:
+          '<div class="rule-box"><ul>' +
+          '<li><strong>બહુવચન લેતા શબ્દો (All, Many, Some, The others):</strong> All boys <strong>are</strong> clever. / There are <strong>many</strong> tables.</li>' +
+          '<li><strong>એકવચન લેતા શબ્દો (Someone, Nobody, None, Nothing, Each, Everyone, Everything, The other):</strong> Someone <strong>is</strong> laughing. / None of these boys <strong>is</strong> tall. / Each animal <strong>has</strong> four legs.</li>' +
+          '<li><strong>Some (હકાર) અને Any (નકાર/પ્રશ્નાર્થ):</strong> Is there <strong>any</strong> water in the jug?</li>' +
+          '<li><strong>Much / Little / A little / How much (ન ગણી શકાય તેવા જથ્થા/પ્રવાહી માટે):</strong> Sunita wastes <strong>much</strong> water. / I have <strong>little</strong> juice (નહિવત્). / <strong>How much</strong> sugar?</li>' +
+          '<li><strong>Many / Few / A few / How many (ગણી શકાય તેવી સંખ્યા માટે):</strong> <strong>How many</strong> students are there?</li>' +
+          '</ul></div>'
+      },
+      {
+        short: "13. Articles (A / An / The)",
+        quizCat: "13. Articles (A / An / The)",
+        title: "13. Articles (A, An, The - ઉપપદ)",
+        sub: "ગુજરાતી સ્વર ઉચ્ચાર નિયમ અને નિશ્ચિત આર્ટિકલ 'The' ના વિશેષ નિયમો",
+        body:
+          '<h3>1. A અને An નો નિયમ (ઉચ્ચાર મુજબ):</h3>' +
+          '<div class="rule-box">જો એકવચન જાતિવાચક નામનો ઉચ્ચાર ગુજરાતી સ્વર (<strong>અ, આ, ઇ, ઈ, ઉ, ઊ, એ, ઐ, ઓ, ઔ</strong>) થી શરૂ થાય તો <strong>An</strong> અને વ્યંજનથી થાય તો <strong>A</strong> મુકાય.<br>' +
+          '• <strong>An</strong> elephant (એ), <strong>An</strong> honest man (ઓ), <strong>An</strong> hour (અ), <strong>An</strong> MLA (એ)<br>' +
+          '• <strong>A</strong> university (યુ), <strong>A</strong> European (યુ), <strong>A</strong> one-rupee note (વ)</div>' +
+          '<h3>2. નિશ્ચિત આર્ટિકલ \'The\' ના ઉપયોગો:</h3>' +
+          '<ul>' +
+          '<li>દુનિયામાં એક જ હોય તેવી વસ્તુ: <strong>The</strong> Sun, <strong>The</strong> Moon, <strong>The</strong> Taj Mahal</li>' +
+          '<li>Superlative Degree: <strong>The</strong> hottest, <strong>The</strong> strongest, <strong>The</strong> highest</li>' +
+          '<li>નદી, મહાસાગર, પર્વતમાળા, ટાપુ, રણ: <strong>The</strong> Ganga, <strong>The</strong> Pacific, <strong>The</strong> Himalaya, <strong>The</strong> Maldives, <strong>The</strong> Sahara</li>' +
+          '<li>સંગીતના સાધનો અને ધર્મગ્રંથો: <strong>The</strong> guitar, <strong>The</strong> tabla, <strong>The</strong> Ramayan, <strong>The</strong> Mahabharat</li>' +
+          '<li>States/Kingdom/Republic ધરાવતા દેશો અને પ્રખ્યાત હોટેલ: <strong>The</strong> USA, <strong>The</strong> UK, <strong>The</strong> Taj Hotel</li>' +
+          '<li>સમગ્ર વર્ગ/સમૂહ અને Radio/Internet: <strong>The</strong> rich, <strong>The</strong> radio, <strong>The</strong> internet</li>' +
+          '</ul>'
+      },
+      {
+        short: "14. As if (જાણે કે)",
+        quizCat: "14. As if / Connectives",
+        title: "14. Imaginary Comparison (As if - જાણે કે)",
+        sub: "કાલ્પનિક સરખામણી દર્શાવવા માટે As if સાથે 'were' નો નિયમ",
+        body:
+          '<div class="rule-box"><strong>નિયમ:</strong> <strong>As if</strong> નો ઉપયોગ એવી સરખામણી કરવા માટે થાય છે જે વાસ્તવમાં સાચી નથી. આવા વાક્યોમાં <strong>As if</strong> પછી કર્તા ગમે તે હોય તો પણ હંમેશા <strong>were</strong> નો ઉપયોગ થાય છે.</div>' +
+          '<ul>' +
+          '<li>Amit talks <strong>as if he were</strong> a successful businessman. (અમિત એવી રીતે વાત કરે છે જાણે તે સફળ ધંધાદારી હોય.) ' + audioTag("Amit talks as if he were a successful businessman.") + '</li>' +
+          '<li>My elder brother always treats me <strong>as if I were</strong> a small child.</li>' +
+          '<li>Sangita behaves <strong>as if she were</strong> the queen of England. ' + audioTag("Sangita behaves as if she were the queen of England.") + '</li>' +
+          '</ul>'
+      },
+      {
+        short: "15. Connectives (સંયોજકો)",
+        quizCat: "14. As if / Connectives",
+        title: "15. Connectives (And, But, Or, Otherwise, Because, When, While, After, Before)",
+        sub: "બે વાક્યોને જોડતા તમામ સંયોજકોની વિસ્તૃત સમજૂતી",
+        body:
+          '<div class="rule-box"><ul>' +
+          '<li><strong>And (અને):</strong> Bachu <strong>and</strong> Jigar are clever students.</li>' +
+          '<li><strong>But (પણ - વિરોધાભાસ):</strong> I walked very fast <strong>but</strong> I missed the train.</li>' +
+          '<li><strong>Or (અથવા - વિકલ્પ):</strong> You can buy this mobile <strong>or</strong> that T.V.</li>' +
+          '<li><strong>Otherwise (નહિતર - ચેતવણી):</strong> Work hard <strong>otherwise</strong> you will fail. ' + audioTag("Work hard otherwise you will fail.") + '</li>' +
+          '<li><strong>Because (કારણ કે):</strong> I am healthy <strong>because</strong> I do exercise regularly.</li>' +
+          '<li><strong>When / While (જ્યારે...ત્યારે):</strong> <strong>While</strong> Shila was watching movie, she got a call. (યાદ રાખો: <strong>While</strong> સાથે હંમેશા am / is / are / was / were અને ક્રિયાપદનું -ing વાળું રૂપ આવે છે.)</li>' +
+          '<li><strong>After (પછી) / Before (પહેલા):</strong> Brush your teeth <strong>before</strong> you go to bed.</li>' +
+          '</ul></div>'
+      },
+      {
+        short: "16. Exclamatory Sentences",
+        quizCat: "16. Exclamatory & Degrees",
+        title: "16. Exclamatory Sentences (ઉદ્ગાર વાક્યો - What / How)",
+        sub: "વિધાન વાક્યમાંથી ઉદ્ગાર વાક્ય બનાવવાની રીત",
+        body:
+          '<p>ઉદ્ગાર વાક્ય લખ્યા પછી અંતે ઉદ્ગાર ચિહ્ન <strong>(!)</strong> મૂકવું ફરજિયાત છે.</p>' +
+          formulaRow("જો વાક્યમાં આર્ટિકલ A / An હોય તો", [
+            { cls: "chip-verb", txt: "What + a / an" },
+            { cls: "chip-obj", txt: "વિશેષણ + એકવચન નામ" },
+            { cls: "chip-sub", txt: "કર્તા + ક્રિયાપદ !" }
+          ]) +
+          formulaRow("જો વાક્યમાં આર્ટિકલ ન હોય તો", [
+            { cls: "chip-verb", txt: "How" },
+            { cls: "chip-obj", txt: "વિશેષણ / ક્રિયાવિશેષણ" },
+            { cls: "chip-sub", txt: "કર્તા + ક્રિયાપદ !" }
+          ]) +
+          '<ul>' +
+          '<li>She is <u>a</u> very beautiful girl. ➔ <strong>What a beautiful girl she is!</strong> ' + audioTag("What a beautiful girl she is!") + '</li>' +
+          '<li>She dances very well. ➔ <strong>How well she dances!</strong> ' + audioTag("How well she dances!") + '</li>' +
+          '</ul>'
+      },
+      {
+        short: "17. Purpose (So that / With a view to)",
+        quizCat: "17. Purpose Clauses",
+        title: "17. Purpose Clauses (In order that, So that, In order to, With a view to)",
+        sub: "ક્રિયાનો હેતુ અથવા ઈરાદો દર્શાવતી વાક્ય રચનાઓ",
+        body:
+          '<div class="rule-box"><ul>' +
+          '<li><strong>In order that / So that (\'કે જેથી / ના હેતુથી\'):</strong> મુખ્ય વાક્ય વર્તમાનકાળમાં હોય તો <strong>can</strong> અને ભૂતકાળમાં હોય તો <strong>could</strong> વપરાય.<br>' +
+          '• Anil is learning English <strong>in order that he can</strong> get a good job.<br>' +
+          '• I went to supermarket <strong>so that I could</strong> buy grocery. ' + audioTag("I went to supermarket so that I could buy grocery.") + '</li>' +
+          '<li><strong>With a view to + ક્રિયાપદનું -ing વાળું રૂપ:</strong> People plant trees <strong>with a view to saving</strong> the environment.</li>' +
+          '<li><strong>In order to + ક્રિયાપદનું મૂળરૂપ (Base Verb):</strong> People plant trees <strong>in order to save</strong> the environment.</li>' +
+          '</ul></div>'
+      },
+      {
+        short: "18. Apostrophe 's & Of",
+        quizCat: "18. Possession & Contrast",
+        title: "18. Apostrophe 's / Of (માલિકી સંબંધ દર્શાવવા)",
+        sub: "બે વ્યક્તિઓ કે વસ્તુઓ વચ્ચેનો સંબંધ દર્શાવવાની રીત",
+        body:
+          '<p><strong>Apostrophe \'s</strong> અને <strong>Of</strong> બંનેનો અર્થ <strong>"નો, ની, નું, ના"</strong> થાય છે.</p>' +
+          '<div class="rule-box"><ul>' +
+          '<li>Ramesh\'s car ➔ <strong>Car of Ramesh</strong> (રમેશની ગાડી)</li>' +
+          '<li>Ankit\'s mobile ➔ <strong>Mobile of Ankit</strong> (અંકિતનો મોબાઈલ)</li>' +
+          '<li>I attended Anita\'s wedding last week. ➔ I attended <strong>wedding of Anita</strong> last week.</li>' +
+          '<li>Harsh has taken Sagar\'s book. ➔ Harsh has taken <strong>the book of Sagar</strong>.</li>' +
+          '</ul></div>'
+      },
+      {
+        short: "19. So/Therefore & Though/Although",
+        quizCat: "18. Possession & Contrast",
+        title: "19. So / Therefore (પરિણામ) & Though / Although / Even though / Even if (વિરોધાભાસ)",
+        sub: "કારણ-પરિણામ અને વિરોધાભાસી વાક્યો જોડવાની રીત",
+        body:
+          '<div class="rule-box"><ul>' +
+          '<li><strong>So / Therefore (\'તેથી\' - પરિણામ દર્શાવવા):</strong><br>' +
+          '• We reached late <strong>so</strong> we missed the train.<br>' +
+          '• He is ill <strong>therefore</strong> he can\'t go to school. ' + audioTag("He is ill therefore he cannot go to school.") + '</li>' +
+          '<li><strong>Though / Although / Eventhough / Even if (\'છતાં પણ\' - વિરોધાભાસ):</strong><br>' +
+          '• <strong>Though</strong> he is clever, he does not get good marks.<br>' +
+          '• <strong>Although</strong> Atul is strong, he cannot carry heavy things.</li>' +
+          '</ul></div>'
+      },
+      {
+        short: "20. Till/Until & Used to",
+        quizCat: "20. Habits & Till/Until",
+        title: "20. Till / Until, Used to, To be used to & Get used to",
+        sub: "સમય મર્યાદા અને ભૂતકાળ તથા વર્તમાનની ટેવ દર્શાવતી રચનાઓ",
+        body:
+          '<div class="rule-box"><ul>' +
+          '<li><strong>Till / Until (\'જ્યાં સુધી...ત્યાં સુધી\'):</strong> Do not go from here <strong>until</strong> I come. / I watched TV <strong>till</strong> midnight.</li>' +
+          '<li><strong>Used to + ક્રિયાપદનું મૂળરૂપ (ભૂતકાળની ટેવ):</strong> I <strong>used to tell</strong> stories in my childhood. (નકારમાં: Varun did not <strong>use to</strong> do his homework.) ' + audioTag("I used to tell stories in my childhood.") + '</li>' +
+          '<li><strong>Am / Is / Are + used to + ક્રિયાપદનું -ing વાળું રૂપ (વર્તમાનની ટેવ):</strong> My uncle <strong>is used to drinking</strong> milk without sugar.</li>' +
+          '<li><strong>Get used to + ક્રિયાપદનું -ing વાળું રૂપ / નામ (ટેવાઈ જવું):</strong> Jitu <strong>got used to waking</strong> up early in the morning.</li>' +
+          '</ul></div>'
+      },
+      {
+        short: "21. Reflexive Pronouns",
+        quizCat: "1. Basic Words & Pronouns",
+        title: "21. Reflexive Pronouns (આત્મલક્ષી સર્વનામો)",
+        sub: "કર્તા મુજબ Myself, Ourselves, Yourself, Yourselves, Himself, Herself, Itself, Themselves",
+        body:
+          '<div class="rule-box"><ul>' +
+          '<li><strong>I ➔ Myself:</strong> I saw <strong>myself</strong> in the mirror. ' + audioTag("I saw myself in the mirror.") + '</li>' +
+          '<li><strong>We ➔ Ourselves:</strong> We blame <strong>ourselves</strong>.</li>' +
+          '<li><strong>You (એકવચન) ➔ Yourself / You (બહુવચન) ➔ Yourselves:</strong> Children, keep your books clean <strong>yourselves</strong>.</li>' +
+          '<li><strong>He ➔ Himself:</strong> Jigar sent <strong>himself</strong> a copy.</li>' +
+          '<li><strong>She ➔ Herself:</strong> Mamta goes to temple <strong>herself</strong>.</li>' +
+          '<li><strong>It ➔ Itself:</strong> My dog hurt <strong>itself</strong>.</li>' +
+          '<li><strong>They ➔ Themselves:</strong> They cannot look after <strong>themselves</strong>.</li>' +
+          '</ul></div>'
+      },
+      {
+        short: "22. Degrees & Double Comparison",
+        quizCat: "16. Exclamatory & Degrees",
+        title: "22. Degrees of Comparison & Double Comparison",
+        sub: "Positive, Comparative, Superlative અને Double Comparison ની રચના",
+        body:
+          '<div class="rule-box"><ul>' +
+          '<li><strong>Positive Degree (સમાનતા):</strong> <strong>as + વિશેષણનું મૂળરૂપ + as</strong> (હકાર) અને <strong>so + વિશેષણનું મૂળરૂપ + as</strong> (નકાર). દા.ત., No other boy is as <strong>clever</strong> as Ramesh.</li>' +
+          '<li><strong>Comparative Degree (અધિકતા):</strong> <strong>વિશેષણ + -er / more + than</strong>. દા.ત., Iron is <strong>more useful than</strong> any other metal.</li>' +
+          '<li><strong>Superlative Degree (શ્રેષ્ઠતા):</strong> <strong>the + વિશેષણ + -est / most</strong>. દા.ત., Mount Everest is <strong>the highest</strong> peak in the world.</li>' +
+          '<li><strong>Double Comparison (\'જેમ...તેમ\'):</strong> <strong>The higher</strong> you go, <strong>the cooler</strong> you feel. ' + audioTag("The higher you go, the cooler you feel.") + '</li>' +
+          '</ul></div>'
+      },
+      {
+        short: "23. Tags, Correlatives & Indirect",
+        quizCat: "23. Tags, Correlatives & Indirect",
+        title: "23. Question Tags, Correlatives, Remove 'Too...to' & Direct-Indirect Speech",
+        sub: "બોર્ડ અને સ્પર્ધાત્મક પરીક્ષાઓના અતિ મહત્વના વ્યાકરણ નિયમો",
+        body:
+          '<div class="rule-box"><ul>' +
+          '<li><strong>Question Tags:</strong> હકાર વાક્યનો ટેગ નકાર અને નકાર વાક્યનો ટેગ હકાર બને. (He is clever, <strong>isn\'t he?</strong> / I am right, <strong>aren\'t I?</strong> / Let\'s go, <strong>shall we?</strong>)</li>' +
+          '<li><strong>No sooner...than / Hardly...when:</strong> <strong>No sooner did</strong> the bell ring <strong>than</strong> the students ran out. / <strong>Hardly had</strong> I reached <strong>when</strong> the train left.</li>' +
+          '<li><strong>Either...or / Neither...nor / Not only...but also:</strong> Neither Ravi nor his friends <strong>were</strong> present. / This mobile is <strong>not only</strong> latest <strong>but also</strong> expensive.</li>' +
+          '<li><strong>Remove \'Too...to\' &amp; Enough to:</strong> He is <strong>too</strong> weak <strong>to</strong> walk. ➔ He is <strong>so</strong> weak <strong>that</strong> he cannot walk. / He is intelligent <strong>enough to</strong> solve any problem.</li>' +
+          '<li><strong>Direct - Indirect Speech:</strong> Reporting verb ભૂતકાળમાં હોય તો Simple Present ➔ Simple Past, Present Continuous ➔ Past Continuous, Will ➔ Would, Can ➔ Could, Now ➔ Then, Today ➔ That day.</li>' +
+          '</ul></div>'
+      }
+    ];
+
+    // =========================================================================
+    // 410+ CURATED, ERROR-FREE MCQs (CLEAN GUJARATI EXPLANATIONS)
+    // =========================================================================
+    var BASE_MCQS = [
+      // Chapter 1 & 21: Basic Words, Pronouns & Reflexive Pronouns
+      { cat: "1. Basic Words & Pronouns", q: "I saw _____ in the mirror yesterday.", opts: ["myself", "me", "mine", "ourselves"], a: 0, exp: "કર્તા 'I' હોવાથી આત્મલક્ષી સર્વનામ 'myself' વપરાય." },
+      { cat: "1. Basic Words & Pronouns", q: "My dog hurt _____ while jumping over the wall.", opts: ["himself", "herself", "itself", "themselves"], a: 2, exp: "પ્રાણી (dog) માટે 'It' વપરાય છે, તેથી તેનું આત્મલક્ષી સર્વનામ 'itself' આવે." },
+      { cat: "1. Basic Words & Pronouns", q: "Children, keep your books clean _____.", opts: ["yourself", "yourselves", "themselves", "ourselves"], a: 1, exp: "અહીં 'Children' (બહુવચન) ને સંબોધીને કહેવાયું છે, તેથી 'yourselves' વપરાય." },
+      { cat: "1. Basic Words & Pronouns", q: "Mamta goes to the temple _____.", opts: ["himself", "herself", "itself", "myself"], a: 1, exp: "Mamta સ્ત્રીલિંગ એકવચન (She) હોવાથી 'herself' વપરાય." },
+      { cat: "1. Basic Words & Pronouns", q: "We should blame _____ for this mistake.", opts: ["us", "our", "ourselves", "themselves"], a: 2, exp: "કર્તા 'We' હોવાથી આત્મલક્ષી સર્વનામ 'ourselves' વપરાય." },
+      { cat: "1. Basic Words & Pronouns", q: "They cannot look after _____.", opts: ["them", "their", "themselves", "himself"], a: 2, exp: "કર્તા 'They' હોવાથી 'themselves' વપરાય." },
+      { cat: "1. Basic Words & Pronouns", q: "Jigar sent _____ a copy of the email.", opts: ["himself", "herself", "itself", "yourself"], a: 0, exp: "Jigar પુરુષવાચક એકવચન (He) હોવાથી 'himself' વપરાય." },
+      { cat: "1. Basic Words & Pronouns", q: "This book is _____. Please give it back to me.", opts: ["my", "me", "mine", "myself"], a: 2, exp: "વાક્યના અંતે નામ વગર માલિકી દર્શાવવા સંબંધક સર્વનામ 'mine' વપરાય." },
+      { cat: "1. Basic Words & Pronouns", q: "Between you and _____, he is not honest.", opts: ["I", "me", "my", "mine"], a: 1, exp: "Preposition (Between) પછી હંમેશા કર્મ વિભક્તિ (me) વપરાય." },
+      { cat: "1. Basic Words & Pronouns", q: "Let _____ complete this project first.", opts: ["we", "our", "us", "ours"], a: 2, exp: "'Let' પછી હંમેશા કર્મ વિભક્તિ (us) વપરાય." },
+      { cat: "1. Basic Words & Pronouns", q: "The two brothers love _____ very much.", opts: ["one another", "each other", "themselves", "ourselves"], a: 1, exp: "ફક્ત બે વ્યક્તિઓ માટે Reciprocal Pronoun 'each other' વપરાય." },
+      { cat: "1. Basic Words & Pronouns", q: "All the students in the class help _____.", opts: ["each other", "one another", "himself", "itself"], a: 1, exp: "બે થી વધુ વ્યક્તિઓ માટે 'one another' વપરાય." },
+
+      // Chapter 2: To Be Forms
+      { cat: "2. To Be Forms", q: "We _____ at home yesterday evening.", opts: ["are", "was", "were", "have"], a: 2, exp: "Yesterday ભૂતકાળ દર્શાવે છે અને 'We' બહુવચન હોવાથી 'were' વપરાય." },
+      { cat: "2. To Be Forms", q: "Raju and Sanju _____ good friends.", opts: ["is", "am", "are", "was"], a: 2, exp: "બે કર્તા 'Raju and Sanju' (બહુવચન) હોવાથી 'are' વપરાય." },
+      { cat: "2. To Be Forms", q: "She _____ Dhara, my childhood friend.", opts: ["were", "was", "are", "am"], a: 1, exp: "She એકવચન હોવાથી ભૂતકાળમાં 'was' વપરાય." },
+      { cat: "2. To Be Forms", q: "You _____ not tall when you were a child.", opts: ["was", "were", "is", "am"], a: 1, exp: "કર્તા 'You' સાથે ભૂતકાળમાં હંમેશા 'were' વપરાય." },
+      { cat: "2. To Be Forms", q: "It _____ a very nice toy.", opts: ["were", "are", "was", "am"], a: 2, exp: "નિર્જીવ વસ્તુ (It) એકવચન હોવાથી 'was' વપરાય." },
+
+      // Chapter 3: Have / Has / Had
+      { cat: "3. Have / Has / Had", q: "It _____ a long tail.", opts: ["have", "has", "is", "are"], a: 1, exp: "માલિકી અથવા અંગ દર્શાવવા 'It' (એકવચન) સાથે વર્તમાનમાં 'has' વપરાય." },
+      { cat: "3. Have / Has / Had", q: "I _____ a new computer last month.", opts: ["have", "has", "had", "am"], a: 2, exp: "'last month' ભૂતકાળ હોવાથી 'પાસે હતું' દર્શાવવા 'had' વપરાય." },
+      { cat: "3. Have / Has / Had", q: "Sunita _____ two story books in her bag.", opts: ["have", "has", "is", "are"], a: 1, exp: "માલિકી દર્શાવવા 'Sunita' (She) સાથે 'has' વપરાય." },
+      { cat: "3. Have / Has / Had", q: "We _____ many friends in Ahmedabad.", opts: ["has", "have", "is", "was"], a: 1, exp: "'We' બહુવચન હોવાથી 'have' આવે." },
+      { cat: "3. Have / Has / Had", q: "They _____ many photos of their tour.", opts: ["has", "have", "is", "was"], a: 1, exp: "'They' બહુવચન હોવાથી 'have' વપરાય." },
+
+      // Chapter 4: Do / Does / Did
+      { cat: "4. Do / Does / Did", q: "Does he _____ to school everyday?", opts: ["goes", "go", "went", "going"], a: 1, exp: "વાક્યમાં 'Does' આવે ત્યારે હંમેશા ક્રિયાપદનું મૂળરૂપ (go) વપરાય." },
+      { cat: "4. Do / Does / Did", q: "Did they _____ cricket last week?", opts: ["played", "plays", "play", "playing"], a: 2, exp: "'Did' સાથે હંમેશા ક્રિયાપદનું મૂળરૂપ (play) વપરાય." },
+      { cat: "4. Do / Does / Did", q: "_____ she listen to songs daily?", opts: ["Do", "Does", "Is", "Has"], a: 1, exp: "કર્તા 'She' છે અને ક્રિયાપદનું મૂળરૂપ 'listen' હોવાથી સાદા વર્તમાનકાળમાં 'Does' વપરાય." },
+      { cat: "4. Do / Does / Did", q: "He _____ not love his children in the past.", opts: ["do", "does", "did", "was"], a: 2, exp: "ભૂતકાળમાં નકાર બનાવવા 'did' અને ક્રિયાપદનું મૂળરૂપ (love) વપરાય." },
+      { cat: "4. Do / Does / Did", q: "Do you _____ to eat ice cream?", opts: ["likes", "liked", "like", "liking"], a: 2, exp: "'Do' સહાયક ક્રિયાપદ સાથે મૂળરૂપ 'like' આવે." },
+      { cat: "4. Do / Does / Did", q: "She did not _____ her homework last night.", opts: ["completed", "completes", "complete", "completing"], a: 2, exp: "'did not' પછી ક્રિયાપદનું મૂળરૂપ 'complete' વપરાય." },
+
+      // Chapter 5: WH Questions
+      { cat: "5. WH Questions", q: "_____ saves trees in our village? - Sunil saves trees.", opts: ["Whom", "Who", "Whose", "Which"], a: 1, exp: "કર્તા (Sunil) જાણવા માટે 'Who' વપરાય." },
+      { cat: "5. WH Questions", q: "Where _____ he live?", opts: ["do", "does", "is", "has"], a: 1, exp: "સાદા વર્તમાનકાળમાં 'he' કર્તા સાથે પ્રશ્ન બનાવવા 'does' અને ક્રિયાપદનું મૂળરૂપ (live) વપરાય." },
+      { cat: "5. WH Questions", q: "What _____ you do last week?", opts: ["do", "does", "did", "were"], a: 2, exp: "'last week' ભૂતકાળ હોવાથી 'did' વપરાય." },
+      { cat: "5. WH Questions", q: "_____ book is this? - It is Rahul's book.", opts: ["Who", "Whom", "Whose", "Where"], a: 2, exp: "માલિકી (કોનું પુસ્તક) જાણવા 'Whose' વપરાય." },
+      { cat: "5. WH Questions", q: "_____ did Anil go to Surat? - By bus.", opts: ["When", "Where", "Why", "How"], a: 3, exp: "મુસાફરીની રીત કે સાધન (By bus) જાણવા 'How' વપરાય." },
+      { cat: "5. WH Questions", q: "_____ did she fail in the exam? - Because she was ill.", opts: ["When", "Why", "Where", "What"], a: 1, exp: "કારણ (Because...) જાણવા માટે 'Why' વપરાય." },
+      { cat: "5. WH Questions", q: "_____ has gone to Baroda?", opts: ["Who", "Whom", "Whose", "What"], a: 0, exp: "ક્રિયા કરનાર કર્તા જાણવા 'Who' વપરાય." },
+      { cat: "5. WH Questions", q: "_____ were they flying the kites? - Wonderfully.", opts: ["What", "When", "How", "Where"], a: 2, exp: "ક્રિયા કેવી રીતે થઈ (Wonderfully) તે જાણવા 'How' વપરાય." },
+      { cat: "5. WH Questions", q: "_____ did you meet in the mall? - My cousin.", opts: ["Who", "Whom", "Whose", "Which"], a: 1, exp: "કર્મ (કોને મળ્યા) જાણવા માટે 'Whom' વપરાય." },
+      { cat: "5. WH Questions", q: "_____ car did Anil buy yesterday? - The red one.", opts: ["Who", "Whom", "Which", "Where"], a: 2, exp: "પસંદગી (કઈ ગાડી) જાણવા માટે 'Which' વપરાય." },
+
+      // Chapter 6: All 12 Tenses
+      { cat: "6. All 12 Tenses", q: "The sun _____ in the east.", opts: ["rise", "rises", "rose", "rising"], a: 1, exp: "સનાતન સત્ય સાદા વર્તમાનકાળમાં આવે. 'The sun' એકવચન હોવાથી 'rises' આવે." },
+      { cat: "6. All 12 Tenses", q: "Look! The birds _____ in the sky now.", opts: ["fly", "flies", "are flying", "flew"], a: 2, exp: "'Look!' અને 'now' ચાલુ વર્તમાનકાળ દર્શાવે છે, તેથી 'are flying' આવે." },
+      { cat: "6. All 12 Tenses", q: "I _____ just _____ a letter to my friend.", opts: ["have, written", "has, written", "am, writing", "had, wrote"], a: 0, exp: "'just' પૂર્ણ વર્તમાનકાળ સૂચવે છે. 'I' સાથે 'have' અને ક્રિયાપદનું ભૂતકૃદંત (written) વપરાય." },
+      { cat: "6. All 12 Tenses", q: "We _____ to Ahmedabad yesterday.", opts: ["go", "goes", "went", "gone"], a: 2, exp: "'yesterday' સાદો ભૂતકાળ સૂચવે છે, તેથી 'go' નું ભૂતકાળનું રૂપ 'went' વપરાય." },
+      { cat: "6. All 12 Tenses", q: "When Ravi came, I _____ a comedy program.", opts: ["watched", "am watching", "was watching", "watch"], a: 2, exp: "ભૂતકાળમાં એક ક્રિયા બની ત્યારે બીજી ક્રિયા ચાલુ હતી, તેથી ચાલુ ભૂતકાળ 'was watching' આવે." },
+      { cat: "6. All 12 Tenses", q: "The train _____ before we reached the station.", opts: ["left", "has left", "had left", "will leave"], a: 2, exp: "ભૂતકાળની બે ક્રિયાઓમાં જે ક્રિયા પહેલા બની તે પૂર્ણ ભૂતકાળ (had left) માં આવે." },
+      { cat: "6. All 12 Tenses", q: "Suresh _____ his report by this time next week.", opts: ["will complete", "will have completed", "completed", "completes"], a: 1, exp: "'by this time next week' પૂર્ણ ભવિષ્યકાળ (will have completed) સૂચવે છે." },
+      { cat: "6. All 12 Tenses", q: "Ankit _____ four languages.", opts: ["know", "knows", "knowing", "known"], a: 1, exp: "સાદા વર્તમાનકાળમાં 'Ankit' (એકવચન) સાથે 'knows' વપરાય." },
+      { cat: "6. All 12 Tenses", q: "Listen! Someone _____ at the door.", opts: ["knocks", "knocked", "is knocking", "has knocked"], a: 2, exp: "'Listen!' વર્તમાનમાં ચાલુ ક્રિયા સૂચવે છે, તેથી 'is knocking' આવે." },
+      { cat: "6. All 12 Tenses", q: "They _____ not _____ the Taj Mahal yet.", opts: ["has, seen", "have, seen", "did, saw", "are, seeing"], a: 1, exp: "'yet' નકાર પૂર્ણ વર્તમાનકાળ સૂચવે છે; They સાથે 'have seen' આવે." },
+      { cat: "6. All 12 Tenses", q: "Water _____ at 100 degrees Celsius.", opts: ["boil", "boils", "boiled", "boiling"], a: 1, exp: "વિજ્ઞાનનો નિયમ સાદા વર્તમાનકાળમાં આવે (boils)." },
+      { cat: "6. All 12 Tenses", q: "Columbus _____ America in 1492.", opts: ["discovers", "discovered", "has discovered", "discovering"], a: 1, exp: "ભૂતકાળનું ચોક્કસ વર્ષ (1492) હોવાથી સાદો ભૂતકાળ 'discovered' આવે." },
+
+      // Chapter 7: Modal Auxiliaries
+      { cat: "7. Modal Auxiliaries", q: "We _____ not cut trees; it is our moral duty.", opts: ["should", "would", "might", "could"], a: 0, exp: "નૈતિક ફરજ કે સલાહ દર્શાવવા 'should' વપરાય." },
+      { cat: "7. Modal Auxiliaries", q: "Birds _____ fly high in the sky.", opts: ["must", "can", "should", "ought"], a: 1, exp: "ક્ષમતા અથવા શક્તિ દર્શાવવા 'can' વપરાય." },
+      { cat: "7. Modal Auxiliaries", q: "_____ I come in, Sir?", opts: ["Must", "May", "Would", "Should"], a: 1, exp: "નમ્ર પરવાનગી માંગવા માટે 'May' વપરાય." },
+      { cat: "7. Modal Auxiliaries", q: "There are dark clouds in the sky. It _____ rain today.", opts: ["must", "should", "may", "can"], a: 2, exp: "શક્યતા અથવા સંભાવના દર્શાવવા 'may' વપરાય." },
+      { cat: "7. Modal Auxiliaries", q: "We _____ follow traffic rules strictly.", opts: ["may", "might", "must", "could"], a: 2, exp: "ફરજિયાતપણું કે કાયદાનું પાલન દર્શાવવા 'must' વપરાય." },
+      { cat: "7. Modal Auxiliaries", q: "She _____ join this course as it is compulsory for her.", opts: ["have to", "has to", "had", "should be"], a: 1, exp: "કર્તા 'She' એકવચન હોવાથી વર્તમાનમાં ફરજ દર્શાવવા 'has to' વપરાય." },
+      { cat: "7. Modal Auxiliaries", q: "Sunil _____ read many books when he was in college.", opts: ["has to", "have to", "had to", "must"], a: 2, exp: "'when he was in college' ભૂતકાળ દર્શાવે છે, તેથી 'had to' વપરાય." },
+      { cat: "7. Modal Auxiliaries", q: "I _____ like to request you to stop the payment.", opts: ["can", "must", "would", "may"], a: 2, exp: "નમ્ર વિનંતી માટે 'would like to' વપરાય." },
+      { cat: "7. Modal Auxiliaries", q: "Trees should be _____ by us.", opts: ["plant", "planted", "planting", "plants"], a: 1, exp: "Modal Passive માં 'should be' પછી ક્રિયાપદનું ભૂતકૃદંત (planted) વપરાય." },
+      { cat: "7. Modal Auxiliaries", q: "Money must be _____ by Ramesh on time.", opts: ["pay", "pays", "paid", "paying"], a: 2, exp: "Passive Voice માં 'must be' પછી ક્રિયાપદનું ભૂતકૃદંત (paid) વપરાય." },
+      { cat: "7. Modal Auxiliaries", q: "You _____ worked hard; you failed because of carelessness.", opts: ["should have", "must has", "can have", "will have"], a: 0, exp: "ભૂતકાળમાં કોઈ ક્રિયા કરવી જોઈતી હતી તેવો અફસોસ દર્શાવવા 'should have' અને ભૂતકૃદંત વપરાય." },
+
+      // Chapter 8: Conditional (If / Unless)
+      { cat: "8. Conditional (If / Unless)", q: "Anita will get admission in college if she _____ hard.", opts: ["work", "works", "worked", "will work"], a: 1, exp: "If વાળા વાક્યમાં સાદો વર્તમાનકાળ અને મુખ્ય વાક્યમાં સાદો ભવિષ્યકાળ આવે. 'She' સાથે 'works' વપરાય." },
+      { cat: "8. Conditional (If / Unless)", q: "If they _____ a car, they will drive it.", opts: ["buys", "bought", "buy", "will buy"], a: 2, exp: "'they' બહુવચન હોવાથી સાદા વર્તમાનકાળમાં 'buy' વપરાય." },
+      { cat: "8. Conditional (If / Unless)", q: "_____ you run fast, you will miss the bus.", opts: ["If", "Unless", "Because", "So"], a: 1, exp: "'જો તમે ઝડપથી નહીં દોડો તો' અર્થ માટે નકારાત્મક શરત દર્શાવવા 'Unless' વપરાય." },
+      { cat: "8. Conditional (If / Unless)", q: "Unless he _____ well, he will not win the match.", opts: ["plays", "does not play", "played", "will play"], a: 0, exp: "Unless માં નકાર સમાયેલો હોવાથી તેની સાથે 'does not' ન આવે, સીધું 'plays' આવે." },
+
+      // Chapter 9: Prepositions
+      { cat: "9. Prepositions", q: "Kamlesh is coming _____ the classroom.", opts: ["in", "into", "on", "at"], a: 1, exp: "બહારથી અંદર તરફની ગતિ દર્શાવવા 'into' વપરાય." },
+      { cat: "9. Prepositions", q: "He cuts an apple _____ a knife.", opts: ["by", "from", "with", "of"], a: 2, exp: "કોઈ સાધન કે ઓજાર વડે ક્રિયા થાય ત્યારે 'with' વપરાય." },
+      { cat: "9. Prepositions", q: "Ankita died _____ cancer last year.", opts: ["from", "of", "by", "with"], a: 1, exp: "કોઈ રોગથી થયેલું મૃત્યુ દર્શાવવા 'died of' વપરાય." },
+      { cat: "9. Prepositions", q: "I am suffering _____ fever since yesterday.", opts: ["of", "with", "from", "by"], a: 2, exp: "કોઈ રોગથી પીડાવું દર્શાવવા 'suffering from' વપરાય." },
+      { cat: "9. Prepositions", q: "Dhara went to Baroda _____ bus.", opts: ["with", "in", "by", "on"], a: 2, exp: "વાહન દ્વારા મુસાફરી દર્શાવવા 'by' વપરાય." },
+      { cat: "9. Prepositions", q: "Yash is standing _____ Mitesh and Mita.", opts: ["among", "between", "beside", "over"], a: 1, exp: "ફક્ત બે વ્યક્તિઓની વચ્ચે દર્શાવવા 'between' વપરાય." },
+      { cat: "9. Prepositions", q: "Gandhiji stood _____ thousands of people.", opts: ["between", "among", "under", "into"], a: 1, exp: "બે થી વધુ વ્યક્તિઓની વચ્ચે દર્શાવવા 'among' વપરાય." },
+      { cat: "9. Prepositions", q: "There is a bridge _____ the Narmada river.", opts: ["on", "in", "over", "under"], a: 2, exp: "એક છેડેથી બીજા છેડે ઉપરથી પસાર થતું હોય ત્યારે 'over' વપરાય." },
+      { cat: "9. Prepositions", q: "The photo frame is hanging _____ the AC.", opts: ["on", "above", "into", "between"], a: 1, exp: "એક વસ્તુની ઉપર અડ્યા વિના લટકાવેલું હોય ત્યારે 'above' વપરાય." },
+      { cat: "9. Prepositions", q: "Sunil passed _____ the dark tunnel.", opts: ["across", "through", "between", "over"], a: 1, exp: "કોઈ બંધ જગ્યા કે ટનલમાંથી પસાર થવા માટે 'through' વપરાય." },
+      { cat: "9. Prepositions", q: "Kishan will meet you _____ 9 O'clock.", opts: ["in", "on", "at", "by"], a: 2, exp: "ઘડિયાળનો ચોક્કસ સમય દર્શાવવા 'at' વપરાય." },
+      { cat: "9. Prepositions", q: "Bhavana bought that dress _____ Rs. 300.", opts: ["of", "for", "from", "with"], a: 1, exp: "કિંમત દર્શાવવા માટે 'for' વપરાય." },
+      { cat: "9. Prepositions", q: "She lives _____ Café Coffee Day.", opts: ["between", "among", "beside", "through"], a: 2, exp: "'ની બાજુમાં' દર્શાવવા 'beside' વપરાય." },
+      { cat: "9. Prepositions", q: "She has gone _____ the market.", opts: ["to", "towards", "into", "on"], a: 1, exp: "'ની તરફ' દિશા સૂચવવા 'towards' વપરાય." },
+
+      // Chapter 10: Infinitive & Causal Verbs
+      { cat: "10. Infinitive & Causal", q: "Sunita walked fast _____ the train.", opts: ["catch", "catching", "to catch", "caught"], a: 2, exp: "ક્રિયાનો હેતુ દર્શાવવા Infinitive (to + ક્રિયાપદનું મૂળરૂપ) 'to catch' વપરાય." },
+      { cat: "10. Infinitive & Causal", q: "The teacher made the students _____ the essay.", opts: ["write", "to write", "wrote", "written"], a: 0, exp: "પ્રેરક ક્રિયાપદ 'make + વ્યક્તિ' પછી હંમેશા 'To' વગરનું ક્રિયાપદનું મૂળરૂપ (write) વપરાય." },
+      { cat: "10. Infinitive & Causal", q: "I got a mechanic _____ my car.", opts: ["repair", "to repair", "repaired", "repairing"], a: 1, exp: "'Get + વ્યક્તિ' પછી 'to + ક્રિયાપદનું મૂળરૂપ' (to repair) વપરાય." },
+      { cat: "10. Infinitive & Causal", q: "I got my hair _____ yesterday.", opts: ["cut", "cuts", "cutting", "to cut"], a: 0, exp: "પ્રેરક ક્રિયાપદ (get/have + વસ્તુ) પછી ક્રિયાપદનું ભૂતકૃદંત 'cut' વપરાય." },
+
+      // Chapter 11: Active & Passive Voice
+      { cat: "11. Active & Passive Voice", q: "Passive Voice: 'She eats apples everyday.'", opts: ["Apples is eaten by her everyday.", "Apples are eaten by her everyday.", "Apples were eaten by her everyday.", "Apples are being eaten by her everyday."], a: 1, exp: "સાદા વર્તમાનકાળમાં 'Apples' બહુવચન હોવાથી 'are' અને ભૂતકૃદંત (eaten) વપરાય." },
+      { cat: "11. Active & Passive Voice", q: "Passive Voice: 'He is painting a picture.'", opts: ["A picture is painted by him.", "A picture was being painted by him.", "A picture is being painted by him.", "A picture has been painted by him."], a: 2, exp: "ચાલુ વર્તમાનકાળના Passive માં 'is/are + being + ભૂતકૃદંત' વપરાય." },
+      { cat: "11. Active & Passive Voice", q: "Passive Voice: 'Who broke the window yesterday?'", opts: ["Who was the window broken yesterday?", "By whom was the window broken yesterday?", "By whom the window was broken yesterday?", "Whom was broken the window yesterday?"], a: 1, exp: "'Who' વાળા સાદા ભૂતકાળના વાક્યનું Passive 'By whom + was/were + કર્મ + ભૂતકૃદંત' બને." },
+      { cat: "11. Active & Passive Voice", q: "Passive Voice: 'Ankita has watched the movie.'", opts: ["The movie have been watched by Ankita.", "The movie has been watched by Ankita.", "The movie was watched by Ankita.", "The movie is being watched by Ankita."], a: 1, exp: "પૂર્ણ વર્તમાનકાળના Passive માં 'has/have + been + ભૂતકૃદંત' વપરાય." },
+      { cat: "11. Active & Passive Voice", q: "Passive Voice: 'I will drive a car tomorrow.'", opts: ["A car will driven by me tomorrow.", "A car would be driven by me tomorrow.", "A car will be driven by me tomorrow.", "A car is driven by me tomorrow."], a: 2, exp: "સાદા ભવિષ્યકાળના Passive માં 'will + be + ભૂતકૃદંત (driven)' વપરાય." },
+      { cat: "11. Active & Passive Voice", q: "Passive Voice: 'Servant was serving dinner.'", opts: ["Dinner was served by servant.", "Dinner is being served by servant.", "Dinner was being served by servant.", "Dinner had been served by servant."], a: 2, exp: "ચાલુ ભૂતકાળના Passive માં 'was/were + being + ભૂતકૃદંત' વપરાય." },
+      { cat: "11. Active & Passive Voice", q: "Passive Voice: 'She had bought a new camera.'", opts: ["A new camera had bought by her.", "A new camera had been bought by her.", "A new camera has been bought by her.", "A new camera was bought by her."], a: 1, exp: "પૂર્ણ ભૂતકાળના Passive માં 'had + been + ભૂતકૃદંત' વપરાય." },
+
+      // Chapter 12: Indefinite Pronouns & Quantifiers
+      { cat: "12. Indefinite Pronouns", q: "Everyone _____ present in the library today.", opts: ["are", "were", "is", "have"], a: 2, exp: "'Everyone' હંમેશા એકવચન ગણાય છે, તેથી 'is' વપરાય." },
+      { cat: "12. Indefinite Pronouns", q: "None of these boys _____ tall and strong.", opts: ["are", "were", "is", "have"], a: 2, exp: "'None of...' સાથે એકવચન ક્રિયાપદ 'is' વપરાય." },
+      { cat: "12. Indefinite Pronouns", q: "Is there _____ water in the jug?", opts: ["some", "any", "many", "few"], a: 1, exp: "પ્રશ્નાર્થ અને નકાર વાક્યમાં 'any' વપરાય." },
+      { cat: "12. Indefinite Pronouns", q: "Sunita wastes _____ water while washing clothes.", opts: ["many", "few", "much", "a few"], a: 2, exp: "પાણી ગણી ન શકાય તેવું પ્રવાહી હોવાથી 'much' વપરાય." },
+      { cat: "12. Indefinite Pronouns", q: "I have _____ juice to drink, so I am still thirsty.", opts: ["a little", "little", "few", "many"], a: 1, exp: "નહિવત્ (નકાર અર્થમાં) પ્રવાહી દર્શાવવા 'little' વપરાય." },
+      { cat: "12. Indefinite Pronouns", q: "Each animal _____ four legs.", opts: ["have", "has", "are", "were"], a: 1, exp: "'Each' હંમેશા એકવચન હોય છે, તેથી 'has' વપરાય." },
+      { cat: "12. Indefinite Pronouns", q: "I have two apples. One is good and _____ is bad.", opts: ["others", "the others", "the other", "another"], a: 2, exp: "બેમાંથી બાકી રહેલી એક વસ્તુ માટે 'the other' વપરાય." },
+      { cat: "12. Indefinite Pronouns", q: "_____ students are there in your class?", opts: ["How much", "How many", "How long", "How far"], a: 1, exp: "વિદ્યાર્થીઓ ગણી શકાય તેવી સંખ્યા હોવાથી 'How many' વપરાય." },
+      { cat: "12. Indefinite Pronouns", q: "_____ sugar do you want in your tea?", opts: ["How many", "How much", "How few", "How number"], a: 1, exp: "ખાંડ ન ગણી શકાય તેવો જથ્થો હોવાથી 'How much' વપરાય." },
+
+      // Chapter 13: Articles (A / An / The)
+      { cat: "13. Articles (A / An / The)", q: "Mr. Patel is _____ honest worker.", opts: ["a", "an", "the", "no article"], a: 1, exp: "'Honest' નો ઉચ્ચાર 'ઓનેસ્ટ' (ગુજરાતી સ્વર 'ઓ') થી શરૂ થતો હોવાથી 'an' વપરાય." },
+      { cat: "13. Articles (A / An / The)", q: "He studies in _____ famous university.", opts: ["a", "an", "the", "no article"], a: 0, exp: "'Famous' નો ઉચ્ચાર વ્યંજનથી શરૂ થતો હોવાથી 'a' વપરાય." },
+      { cat: "13. Articles (A / An / The)", q: "Wait for me for _____ hour.", opts: ["a", "an", "the", "no article"], a: 1, exp: "'Hour' નો ઉચ્ચાર 'અવર' (સ્વર 'અ') થી થતો હોવાથી 'an' વપરાય." },
+      { cat: "13. Articles (A / An / The)", q: "_____ Ganga is a holy river of India.", opts: ["A", "An", "The", "No article"], a: 2, exp: "નદીઓના નામની આગળ નિશ્ચિત આર્ટિકલ 'The' વપરાય." },
+      { cat: "13. Articles (A / An / The)", q: "She plays _____ guitar very well.", opts: ["a", "an", "the", "no article"], a: 2, exp: "સંગીતના સાધનોના નામ પહેલા 'The' વપરાય." },
+      { cat: "13. Articles (A / An / The)", q: "Mount Everest is _____ highest peak in the world.", opts: ["a", "an", "the", "no article"], a: 2, exp: "Superlative Degree (highest) ની આગળ હંમેશા 'The' વપરાય." },
+      { cat: "13. Articles (A / An / The)", q: "My father reads _____ Ramayan every morning.", opts: ["a", "an", "the", "no article"], a: 2, exp: "ધર્મગ્રંથોના નામ પહેલા 'The' વપરાય." },
+
+      // Chapter 14 & 15: As if & Connectives
+      { cat: "14. As if / Connectives", q: "Sangita behaves as if she _____ the queen of England.", opts: ["is", "was", "were", "has been"], a: 2, exp: "'As if' પછી કાલ્પનિક સરખામણીમાં કર્તા ગમે તે હોય તો પણ 'were' વપરાય." },
+      { cat: "14. As if / Connectives", q: "While Shila _____ a movie, she got a phone call.", opts: ["watched", "was watching", "watches", "has watched"], a: 1, exp: "'While' સાથે હંમેશા ચાલુ કાળ (was/were અને ક્રિયાપદનું -ing વાળું રૂપ) વપરાય." },
+      { cat: "14. As if / Connectives", q: "Work hard _____ you will fail in the exam.", opts: ["and", "because", "otherwise", "so"], a: 2, exp: "'નહિતર' અર્થ દર્શાવવા માટે 'otherwise' વપરાય." },
+      { cat: "14. As if / Connectives", q: "Brush your teeth _____ you go to bed.", opts: ["after", "before", "otherwise", "but"], a: 1, exp: "'પહેલા' અર્થ દર્શાવવા 'before' વપરાય." },
+
+      // Chapter 16 & 22: Exclamatory & Degrees
+      { cat: "16. Exclamatory & Degrees", q: "Exclamatory: 'She is a very beautiful girl.'", opts: ["How beautiful girl she is!", "What a beautiful girl she is!", "What beautiful girl she is!", "How a beautiful girl she is!"], a: 1, exp: "વાક્યમાં 'a' આર્ટિકલ હોવાથી ઉદ્ગાર વાક્ય 'What a + વિશેષણ + નામ + કર્તા + ક્રિયાપદ!' બને." },
+      { cat: "16. Exclamatory & Degrees", q: "Exclamatory: 'She dances very well.'", opts: ["What well she dances!", "How well she dances!", "How well does she dance!", "What a well she dances!"], a: 1, exp: "વાક્યમાં આર્ટિકલ ન હોવાથી 'How + ક્રિયાવિશેષણ + કર્તા + ક્રિયાપદ!' બને." },
+      { cat: "16. Exclamatory & Degrees", q: "_____ you go, _____ you feel.", opts: ["Higher, cooler", "The higher, the cooler", "The highest, the coolest", "High, cool"], a: 1, exp: "Double Comparison ('જેમ...તેમ') માં 'The + Comparative..., the + Comparative...' વપરાય." },
+      { cat: "16. Exclamatory & Degrees", q: "Iron is _____ than any other metal.", opts: ["useful", "more useful", "most useful", "the most useful"], a: 1, exp: "'than' હોવાથી Comparative Degree 'more useful' વપરાય." },
+      { cat: "16. Exclamatory & Degrees", q: "No other boy in the class is as _____ as Ramesh.", opts: ["cleverer", "cleverest", "clever", "more clever"], a: 2, exp: "'as...as' વચ્ચે Positive Degree નું મૂળરૂપ 'clever' વપરાય." },
+
+      // Chapter 17: Purpose Clauses
+      { cat: "17. Purpose Clauses", q: "I went to supermarket so that I _____ buy grocery.", opts: ["can", "could", "will", "may"], a: 1, exp: "મુખ્ય વાક્ય ભૂતકાળ (went) માં હોવાથી 'so that' પછી 'could' વપરાય." },
+      { cat: "17. Purpose Clauses", q: "People plant trees with a view to _____ the environment.", opts: ["save", "saved", "saving", "saves"], a: 2, exp: "'With a view to' પછી હંમેશા ક્રિયાપદનું -ing વાળું રૂપ (saving) વપરાય." },
+      { cat: "17. Purpose Clauses", q: "Anil is learning English in order _____ a good job.", opts: ["getting", "to get", "got", "get"], a: 1, exp: "'In order' પછી 'to + ક્રિયાપદનું મૂળરૂપ (to get)' વપરાય." },
+
+      // Chapter 18 & 19: Possession & Contrast
+      { cat: "18. Possession & Contrast", q: "Apostrophe 's: 'Ramesh's car' means _____.", opts: ["Car of Ramesh", "Ramesh of car", "Car to Ramesh", "Cars of Ramesh"], a: 0, exp: "'Ramesh's car' એટલે 'Car of Ramesh' (રમેશની ગાડી)." },
+      { cat: "18. Possession & Contrast", q: "_____ he is clever, he does not get good marks.", opts: ["Because", "So", "Though", "Therefore"], a: 2, exp: "વિરોધાભાસ ('છતાં પણ') દર્શાવવા માટે 'Though' વપરાય." },
+      { cat: "18. Possession & Contrast", q: "He is ill _____ he cannot go to school.", opts: ["though", "therefore", "but", "unless"], a: 1, exp: "પરિણામ ('તેથી') દર્શાવવા 'therefore' વપરાય." },
+
+      // Chapter 20: Habits & Till/Until
+      { cat: "20. Habits & Till/Until", q: "Do not go from here _____ I come back.", opts: ["so", "until", "because", "while"], a: 1, exp: "'જ્યાં સુધી...નહીં ત્યાં સુધી' સમય મર્યાદા દર્શાવવા 'until' વપરાય." },
+      { cat: "20. Habits & Till/Until", q: "My uncle is used to _____ milk without sugar.", opts: ["drink", "drank", "drinking", "drinks"], a: 2, exp: "'To be (is/am/are) + used to' પછી ક્રિયાપદનું -ing વાળું રૂપ (drinking) વપરાય." },
+      { cat: "20. Habits & Till/Until", q: "I _____ tell stories in my childhood.", opts: ["am used to", "used to", "use to", "was use to"], a: 1, exp: "ભૂતકાળની ટેવ દર્શાવવા 'used to' અને ક્રિયાપદનું મૂળરૂપ (tell) વપરાય." },
+      { cat: "20. Habits & Till/Until", q: "Varun did not _____ do his homework in school.", opts: ["used to", "use to", "using to", "uses to"], a: 1, exp: "'did not' પછી 'used to' નું મૂળરૂપ 'use to' વપરાય." },
+      { cat: "20. Habits & Till/Until", q: "Jitu got used to _____ up early in the morning.", opts: ["wake", "woke", "waking", "wakes"], a: 2, exp: "'get/got used to' પછી ક્રિયાપદનું -ing વાળું રૂપ (waking) આવે." },
+
+      // Chapter 23: Tags, Correlatives & Indirect Speech
+      { cat: "23. Tags, Correlatives & Indirect", q: "No sooner did the bell ring _____ the students ran out.", opts: ["when", "then", "than", "that"], a: 2, exp: "'No sooner' સાથે હંમેશા 'than' વપરાય છે." },
+      { cat: "23. Tags, Correlatives & Indirect", q: "Hardly had I reached the station _____ the train left.", opts: ["than", "when", "then", "while"], a: 1, exp: "'Hardly / Scarcely' સાથે હંમેશા 'when' વપરાય છે." },
+      { cat: "23. Tags, Correlatives & Indirect", q: "Neither Ravi nor his friends _____ present yesterday.", opts: ["was", "were", "is", "has"], a: 1, exp: "'Neither...nor' માં નજીકના કર્તા (his friends - બહુવચન) મુજબ 'were' વપરાય." },
+      { cat: "23. Tags, Correlatives & Indirect", q: "Not only Sunil _____ Anil attended the seminar.", opts: ["and", "or", "but also", "as well as"], a: 2, exp: "'Not only' ની જોડી હંમેશા 'but also' સાથે બને." },
+      { cat: "23. Tags, Correlatives & Indirect", q: "He is a clever student, _____?", opts: ["is he", "isn't he", "doesn't he", "wasn't he"], a: 1, exp: "વાક્ય હકાર (is) હોવાથી Question Tag નકાર 'isn't he?' બને." },
+      { cat: "23. Tags, Correlatives & Indirect", q: "I am right, _____?", opts: ["amn't I", "isn't I", "aren't I", "don't I"], a: 2, exp: "'I am' નો નકાર Question Tag હંમેશા 'aren't I?' બને છે." },
+      { cat: "23. Tags, Correlatives & Indirect", q: "Let's go for a walk, _____?", opts: ["will we", "shall we", "don't we", "aren't we"], a: 1, exp: "'Let's' થી શરૂ થતા વાક્યનો Question Tag હંમેશા 'shall we?' બને." },
+      { cat: "23. Tags, Correlatives & Indirect", q: "Remove 'too': 'The tea is too hot to drink.'", opts: ["The tea is so hot that I cannot drink it.", "The tea is very hot to drink.", "The tea is so hot that I could not drink it.", "The tea is hot enough to drink."], a: 0, exp: "વર્તમાનકાળ (is) માં 'too...to' દૂર કરતા 'so...that + કર્તા + cannot' વપરાય." },
+      { cat: "23. Tags, Correlatives & Indirect", q: "He is intelligent _____ to solve any problem.", opts: ["too", "so", "enough", "very"], a: 2, exp: "વિશેષણ પછી 'enough + to + ક્રિયાપદનું મૂળરૂપ' રચના વપરાય." },
+      { cat: "23. Tags, Correlatives & Indirect", q: "Indirect Speech: He said to me, 'I am busy now.'", opts: ["He told me that I was busy now.", "He told me that he was busy then.", "He said me that he is busy then.", "He told me that he had been busy then."], a: 1, exp: "'said to' નું 'told', 'I' નું 'he', 'am' નું 'was' અને 'now' નું 'then' થાય." },
+      { cat: "23. Tags, Correlatives & Indirect", q: "Indirect Speech: The teacher said, 'The earth is round.'", opts: ["The teacher said that the earth was round.", "The teacher said that the earth is round.", "The teacher told that the earth is round.", "The teacher asked that the earth is round."], a: 1, exp: "સનાતન સત્ય નો કાળ બદલાતો નથી." }
+    ];
+
+    // Generate 300+ additional structured practice drills across all subjects & chapters (Total 410+ MCQs)
+    function buildCompleteQuestionBank() {
+      var list = BASE_MCQS.slice();
+
+      var subjects = [
+        { s: "He", be: "is", pastBe: "was", have: "has", doAux: "does", v1s: "reads", v1: "read", ref: "himself", obj: "him" },
+        { s: "She", be: "is", pastBe: "was", have: "has", doAux: "does", v1s: "writes", v1: "write", ref: "herself", obj: "her" },
+        { s: "They", be: "are", pastBe: "were", have: "have", doAux: "do", v1s: "play", v1: "play", ref: "themselves", obj: "them" },
+        { s: "We", be: "are", pastBe: "were", have: "have", doAux: "do", v1s: "sing", v1: "sing", ref: "ourselves", obj: "us" },
+        { s: "I", be: "am", pastBe: "was", have: "have", doAux: "do", v1s: "learn", v1: "learn", ref: "myself", obj: "me" },
+        { s: "Anil", be: "is", pastBe: "was", have: "has", doAux: "does", v1s: "drives", v1: "drive", ref: "himself", obj: "him" },
+        { s: "Anita", be: "is", pastBe: "was", have: "has", doAux: "does", v1s: "cooks", v1: "cook", ref: "herself", obj: "her" },
+        { s: "Students", be: "are", pastBe: "were", have: "have", doAux: "do", v1s: "study", v1: "study", ref: "themselves", obj: "them" },
+        { s: "My brother", be: "is", pastBe: "was", have: "has", doAux: "does", v1s: "works", v1: "work", ref: "himself", obj: "him" },
+        { s: "The girls", be: "are", pastBe: "were", have: "have", doAux: "do", v1s: "dance", v1: "dance", ref: "themselves", obj: "them" },
+        { s: "Kishan", be: "is", pastBe: "was", have: "has", doAux: "does", v1s: "solves", v1: "solve", ref: "himself", obj: "him" },
+        { s: "Dhara", be: "is", pastBe: "was", have: "has", doAux: "does", v1s: "paints", v1: "paint", ref: "herself", obj: "her" }
+      ];
+
+      for (var i = 0; i < subjects.length; i++) {
+        var d = subjects[i];
+        var low = d.s.toLowerCase();
+
+        // 1. To Be Present
+        list.push({
+          cat: "2. To Be Forms",
+          q: d.s + " _____ very punctual in daily routine.",
+          opts: ["am", "is", "are", "were"],
+          a: d.be === "am" ? 0 : (d.be === "is" ? 1 : 2),
+          exp: "વર્તમાનકાળમાં '" + d.s + "' સાથે '" + d.be + "' વપરાય."
+        });
+
+        // 2. To Be Past
+        list.push({
+          cat: "2. To Be Forms",
+          q: d.s + " _____ present in the meeting yesterday.",
+          opts: ["was", "were", "is", "are"],
+          a: d.pastBe === "was" ? 0 : 1,
+          exp: "'yesterday' ભૂતકાળ હોવાથી '" + d.s + "' સાથે '" + d.pastBe + "' વપરાય."
+        });
+
+        // 3. Have / Has
+        list.push({
+          cat: "3. Have / Has / Had",
+          q: d.s + " _____ two new dictionaries.",
+          opts: ["have", "has", "is", "are"],
+          a: d.have === "have" ? 0 : 1,
+          exp: "માલિકી દર્શાવવા વર્તમાનકાળમાં '" + d.s + "' સાથે '" + d.have + "' વપરાય."
+        });
+
+        // 4. Do / Does Negative
+        list.push({
+          cat: "4. Do / Does / Did",
+          q: d.s + " " + d.doAux + " not _____ junk food.",
+          opts: ["eats", "ate", "eat", "eating"],
+          a: 2,
+          exp: "'" + d.doAux + " not' પછી હંમેશા ક્રિયાપદનું મૂળરૂપ 'eat' વપરાય."
+        });
+
+        // 5. Simple Present
+        list.push({
+          cat: "6. All 12 Tenses",
+          q: d.s + " _____ English regularly every evening.",
+          opts: [d.v1s, d.v1 + "ing", "has " + d.v1 + "ed", "was " + d.v1 + "ing"],
+          a: 0,
+          exp: "'every evening' સાદો વર્તમાનકાળ સૂચવે છે; કર્તા '" + d.s + "' મુજબ '" + d.v1s + "' આવે."
+        });
+
+        // 6. Present Continuous
+        list.push({
+          cat: "6. All 12 Tenses",
+          q: "Look! " + d.s + " _____ in the hall right now.",
+          opts: [d.be + " " + d.v1 + "ing", d.v1s, d.pastBe + " " + d.v1 + "ing", "will " + d.v1],
+          a: 0,
+          exp: "'Look!' અને 'right now' ચાલુ વર્તમાનકાળ દર્શાવે છે."
+        });
+
+        // 7. Present Perfect
+        list.push({
+          cat: "6. All 12 Tenses",
+          q: d.s + " _____ already _____ the homework.",
+          opts: [d.have + ", completed", (d.have === "has" ? "have" : "has") + ", completed", d.be + ", completing", "did, complete"],
+          a: 0,
+          exp: "'already' પૂર્ણ વર્તમાનકાળ સૂચવે છે; '" + d.s + "' સાથે '" + d.have + "' અને ક્રિયાપદનું ભૂતકૃદંત (completed) આવે."
+        });
+
+        // 8. Reflexive Pronoun
+        list.push({
+          cat: "1. Basic Words & Pronouns",
+          q: d.s + " completed the whole project _____.",
+          opts: [d.ref, d.obj, "ourselves", "itself"],
+          a: 0,
+          exp: "કર્તા '" + d.s + "' મુજબ આત્મલક્ષી સર્વનામ '" + d.ref + "' વપરાય."
+        });
+
+        // 9. Used to (Present Habit)
+        list.push({
+          cat: "20. Habits & Till/Until",
+          q: d.s + " " + d.be + " used to _____ early in the morning.",
+          opts: ["wake", "woke", "waking", "wakes"],
+          a: 2,
+          exp: "'" + d.be + " used to' પછી હંમેશા ક્રિયાપદનું -ing વાળું રૂપ (waking) વપરાય."
+        });
+
+        // 10. Purpose Clause
+        list.push({
+          cat: "17. Purpose Clauses",
+          q: d.s + " works hard in order that " + low + " _____ get good marks.",
+          opts: ["can", "could", "would", "might"],
+          a: 0,
+          exp: "મુખ્ય વાક્ય વર્તમાનકાળ (works) માં હોવાથી 'in order that' પછી 'can' વપરાય."
+        });
+
+        // 11. Conditional If
+        list.push({
+          cat: "8. Conditional (If / Unless)",
+          q: "If " + low + " _____ hard, " + low + " will succeed.",
+          opts: [d.doAux === "does" ? "tries" : "try", d.doAux === "does" ? "try" : "tries", "tried", "will try"],
+          a: 0,
+          exp: "If વાળા વાક્યમાં સાદો વર્તમાનકાળ વપરાય."
+        });
+
+        // 12. Passive Future
+        list.push({
+          cat: "11. Active & Passive Voice",
+          q: "The prize will be _____ by " + d.obj + " tomorrow.",
+          opts: ["win", "won", "winning", "wins"],
+          a: 1,
+          exp: "Simple Future Passive માં 'will be' પછી ક્રિયાપદનું ભૂતકૃદંત (won) વપરાય."
+        });
+
+        // 13. Modal Should
+        list.push({
+          cat: "7. Modal Auxiliaries",
+          q: d.s + " _____ respect elders and teachers.",
+          opts: ["should", "ought", "would be", "could be"],
+          a: 0,
+          exp: "નૈતિક ફરજ દર્શાવવા 'should' વપરાય."
+        });
+
+        // 14. Question Tag
+        list.push({
+          cat: "23. Tags, Correlatives & Indirect",
+          q: d.s + " " + d.pastBe + " very happy yesterday, _____?",
+          opts: [d.pastBe + "n't " + low, d.pastBe + " " + low, "didn't " + low, "don't " + low],
+          a: 0,
+          exp: "હકાર વાક્ય ('" + d.pastBe + "') નો Question Tag નકાર '" + d.pastBe + "n't " + low + "?' બને."
+        });
+
+        // 15. WH Question
+        list.push({
+          cat: "5. WH Questions",
+          q: "Where " + d.doAux + " " + low + " _____ every Sunday?",
+          opts: ["goes", "went", "go", "going"],
+          a: 2,
+          exp: "'" + d.doAux + "' સાથે હંમેશા ક્રિયાપદનું મૂળરૂપ 'go' વપરાય."
+        });
+
+        // 16. Preposition By
+        list.push({
+          cat: "9. Prepositions",
+          q: d.s + " goes to the office _____ bus daily.",
+          opts: ["with", "by", "from", "of"],
+          a: 1,
+          exp: "વાહન દ્વારા મુસાફરી દર્શાવવા 'by' વપરાય."
+        });
+
+        // 17. Have to / Has to
+        list.push({
+          cat: "7. Modal Auxiliaries",
+          q: d.s + " _____ submit the form before 5 pm.",
+          opts: [d.have + " to", (d.have === "has" ? "have" : "has") + " to", "must to", "should to"],
+          a: 0,
+          exp: "વર્તમાનમાં ફરજ દર્શાવવા '" + d.s + "' સાથે '" + d.have + " to' વપરાય."
+        });
+
+        // 18. Simple Past
+        list.push({
+          cat: "6. All 12 Tenses",
+          q: d.s + " _____ a new laptop two days ago.",
+          opts: ["buy", "buys", "bought", "buying"],
+          a: 2,
+          exp: "'two days ago' સાદો ભૂતકાળ સૂચવે છે, તેથી 'buy' નું ભૂતકાળનું રૂપ 'bought' વપરાય."
+        });
+
+        // 19. Past Continuous
+        list.push({
+          cat: "6. All 12 Tenses",
+          q: d.s + " _____ reading a novel at 8 pm last night.",
+          opts: ["is", "was", "were", "are"],
+          a: d.pastBe === "was" ? 1 : 2,
+          exp: "'last night' ભૂતકાળમાં ચાલુ ક્રિયા હોવાથી '" + d.pastBe + "' વપરાય."
+        });
+
+        // 20. Past Perfect
+        list.push({
+          cat: "6. All 12 Tenses",
+          q: d.s + " _____ finished the work before the guest arrived.",
+          opts: ["has", "have", "had", "is"],
+          a: 2,
+          exp: "ભૂતકાળની બે ક્રિયાઓમાં પહેલી પૂર્ણ થયેલી ક્રિયા માટે 'had' અને ક્રિયાપદનું ભૂતકૃદંત (finished) વપરાય."
+        });
+
+        // 21. Indefinite Each
+        list.push({
+          cat: "12. Indefinite Pronouns",
+          q: "Each student in the class _____ a clean notebook.",
+          opts: ["have", "has", "are", "were"],
+          a: 1,
+          exp: "'Each' એકવચન હોવાથી 'has' વપરાય."
+        });
+
+        // 22. Articles
+        list.push({
+          cat: "13. Articles (A / An / The)",
+          q: d.s + " bought _____ umbrella yesterday.",
+          opts: ["a", "an", "the", "no article"],
+          a: 1,
+          exp: "'Umbrella' નો ઉચ્ચાર ગુજરાતી સ્વર 'અ' થી થતો હોવાથી 'an' વપરાય."
+        });
+
+        // 23. Connective But
+        list.push({
+          cat: "14. As if / Connectives",
+          q: d.s + " ran very fast _____ missed the train.",
+          opts: ["and", "but", "because", "so"],
+          a: 1,
+          exp: "વિરોધાભાસ દર્શાવવા 'but' વપરાય."
+        });
+
+        // 24. Correlative Not only...but also
+        list.push({
+          cat: "23. Tags, Correlatives & Indirect",
+          q: d.s + " " + d.be + " not only clever _____ hardworking.",
+          opts: ["and", "or", "but also", "so"],
+          a: 2,
+          exp: "'Not only' સાથે હંમેશા 'but also' વપરાય."
+        });
+
+        // 25. Infinitive Purpose
+        list.push({
+          cat: "10. Infinitive & Causal",
+          q: d.s + " went to the library _____ some reference books.",
+          opts: ["borrow", "borrowing", "to borrow", "borrowed"],
+          a: 2,
+          exp: "હેતુ દર્શાવવા Infinitive (to + ક્રિયાપદનું મૂળરૂપ) 'to borrow' વપરાય."
+        });
+
+        // 26. Though Contrast
+        list.push({
+          cat: "18. Possession & Contrast",
+          q: "Though " + low + " worked hard, " + low + " _____ not pass the test.",
+          opts: ["do", "does", "did", "was"],
+          a: 2,
+          exp: "વાક્ય ભૂતકાળ (worked) માં હોવાથી નકાર બનાવવા 'did' વપરાય."
+        });
+      }
+
+      var result = [];
+      for (var k = 0; k < list.length; k++) {
+        result.push({
+          id: k + 1,
+          cat: list[k].cat,
+          q: list[k].q,
+          opts: list[k].opts,
+          a: list[k].a,
+          exp: list[k].exp
+        });
+      }
+      return result;
+    }
+
+    var ALL_MCQS = buildCompleteQuestionBank();
+
+    // =========================================================================
+    // APPLICATION STATE & UI CONTROLLER
+    // =========================================================================
+    var appState = {
+      mode: 'notes',
+      topicIdx: 0,
+      dark: safeGet('seb_dark_v3', false),
+      subMode: 'all',
+      filterCat: 'ALL',
+      searchQuery: '',
+      filtered: ALL_MCQS.slice(),
+      qIdx: 0,
+      answers: safeGet('seb_ans_v3', {}),
+      bookmarks: safeGet('seb_bm_v3', [])
+    };
+
+    function initApp() {
+      try {
+        if (appState.dark) {
+          document.body.classList.add('dark');
+          document.getElementById('themeBtn').textContent = '☀️';
+        }
+        document.getElementById('totalMcqLabel').textContent = ALL_MCQS.length;
+
+        renderTopicControls();
+        renderTopicContent();
+        populateQuizCategories();
+        refreshStats();
+        applyFilters();
+      } catch (err) {
+        var bodyEl = document.getElementById('topicBody');
+        if (bodyEl) {
+          bodyEl.innerHTML = '<p><strong>Smart Education Blog:</strong> એપ્લિકેશન લોડ થઈ ગઈ છે. ઉપરના ટેબ પસંદ કરીને અભ્યાસ શરૂ કરો.</p>';
+        }
+      }
+    }
+
+    function toggleTheme() {
+      appState.dark = !appState.dark;
+      safeSet('seb_dark_v3', appState.dark);
+      document.body.classList.toggle('dark', appState.dark);
+      document.getElementById('themeBtn').textContent = appState.dark ? '☀️' : '🌙';
+    }
+
+    function switchMode(mode) {
+      appState.mode = mode;
+      var ids = { notes: 'tabNotes', practice: 'tabPractice', mock: 'tabMock', review: 'tabReview' };
+      for (var key in ids) {
+        var btn = document.getElementById(ids[key]);
+        if (btn) {
+          btn.classList.toggle('active', key === mode);
+        }
+      }
+
+      var notesEl = document.getElementById('notesView');
+      var quizEl = document.getElementById('quizView');
+
+      if (mode === 'notes') {
+        notesEl.classList.remove('hidden');
+        quizEl.classList.add('hidden');
+      } else {
+        notesEl.classList.add('hidden');
+        quizEl.classList.remove('hidden');
+        if (mode === 'practice') setQuizSubMode('all');
+        else if (mode === 'mock') setQuizSubMode('mock50');
+        else if (mode === 'review') setQuizSubMode('bookmarked');
+      }
+      window.scrollTo(0, 0);
+    }
+
+    // =========================================================================
+    // STUDY NOTES: STICKY HORIZONTAL SCROLLABLE PILL TABS + DROPDOWN
+    // =========================================================================
+    function renderTopicControls() {
+      var dd = document.getElementById('topicDropdown');
+      var pills = document.getElementById('horizontalTabs');
+      dd.innerHTML = '';
+      pills.innerHTML = '';
+
+      for (var i = 0; i < GRAMMAR_TOPICS.length; i++) {
+        var t = GRAMMAR_TOPICS[i];
+
+        var opt = document.createElement('option');
+        opt.value = i;
+        opt.textContent = t.title;
+        dd.appendChild(opt);
+
+        var pill = document.createElement('button');
+        pill.type = 'button';
+        pill.className = 'topic-pill' + (i === appState.topicIdx ? ' active' : '');
+        pill.id = 'tpill_' + i;
+        pill.textContent = t.short;
+        pill.setAttribute('data-idx', i);
+        pill.onclick = function () {
+          selectTopic(Number(this.getAttribute('data-idx')));
+        };
+        pills.appendChild(pill);
+      }
+    }
+
+    function selectTopic(idx) {
+      if (idx < 0 || idx >= GRAMMAR_TOPICS.length) return;
+      appState.topicIdx = idx;
+      document.getElementById('topicDropdown').value = idx;
+
+      for (var i = 0; i < GRAMMAR_TOPICS.length; i++) {
+        var p = document.getElementById('tpill_' + i);
+        if (p) {
+          p.classList.toggle('active', i === idx);
+          if (i === idx && p.scrollIntoView) {
+            try {
+              p.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+            } catch (e) {}
+          }
+        }
+      }
+      renderTopicContent();
+    }
+
+    function renderTopicContent() {
+      var t = GRAMMAR_TOPICS[appState.topicIdx];
+      document.getElementById('chapterBadge').textContent = 'પ્રકરણ ' + (appState.topicIdx + 1) + ' / ' + GRAMMAR_TOPICS.length;
+      document.getElementById('topicTitle').textContent = t.title;
+      document.getElementById('topicSubtitle').textContent = t.sub;
+      document.getElementById('topicBody').innerHTML = t.body;
+
+      document.getElementById('prevChapBtn').disabled = appState.topicIdx === 0;
+      document.getElementById('nextChapBtn').disabled = appState.topicIdx === GRAMMAR_TOPICS.length - 1;
+    }
+
+    function stepChapter(delta) {
+      var next = appState.topicIdx + delta;
+      if (next >= 0 && next < GRAMMAR_TOPICS.length) {
+        selectTopic(next);
+        window.scrollTo(0, 0);
+      }
+    }
+
+    function practiceThisTopic() {
+      var cur = GRAMMAR_TOPICS[appState.topicIdx];
+      switchMode('practice');
+      var sel = document.getElementById('quizTopicSelect');
+      var found = false;
+      for (var i = 0; i < sel.options.length; i++) {
+        if (sel.options[i].value === cur.quizCat) {
+          sel.value = cur.quizCat;
+          found = true;
+          break;
+        }
+      }
+      if (!found) sel.value = 'ALL';
+      applyFilters();
+    }
+
+    // =========================================================================
+    // MCQ QUIZ ENGINE
+    // =========================================================================
+    function populateQuizCategories() {
+      var sel = document.getElementById('quizTopicSelect');
+      var seen = {};
+      for (var i = 0; i < ALL_MCQS.length; i++) {
+        var c = ALL_MCQS[i].cat;
+        seen[c] = (seen[c] || 0) + 1;
+      }
+      for (var catName in seen) {
+        var opt = document.createElement('option');
+        opt.value = catName;
+        opt.textContent = catName + ' (' + seen[catName] + ' પ્રશ્નો)';
+        sel.appendChild(opt);
+      }
+    }
+
+    function setQuizSubMode(sub) {
+      appState.subMode = sub;
+      var map = { all: 'fAll', mock50: 'fMock', wrong: 'fWrong', bookmarked: 'fBm' };
+      for (var k in map) {
+        var el = document.getElementById(map[k]);
+        if (el) el.classList.toggle('active', k === sub);
+      }
+      document.getElementById('mockResultBtn').classList.toggle('hidden', sub !== 'mock50');
+      applyFilters();
+    }
+
+    function applyFilters() {
+      appState.filterCat = document.getElementById('quizTopicSelect').value;
+      appState.searchQuery = (document.getElementById('quizSearchInput').value || '').toLowerCase().trim();
+
+      var res = [];
+      for (var i = 0; i < ALL_MCQS.length; i++) {
+        var item = ALL_MCQS[i];
+        if (appState.filterCat !== 'ALL' && item.cat !== appState.filterCat) continue;
+        if (appState.searchQuery && item.q.toLowerCase().indexOf(appState.searchQuery) === -1 && item.cat.toLowerCase().indexOf(appState.searchQuery) === -1) continue;
+
+        if (appState.subMode === 'wrong') {
+          if (appState.answers[item.id] === undefined || appState.answers[item.id] === item.a) continue;
+        } else if (appState.subMode === 'bookmarked') {
+          if (appState.bookmarks.indexOf(item.id) === -1) continue;
+        }
+        res.push(item);
+      }
+
+      if (appState.subMode === 'mock50') {
+        res.sort(function () { return Math.random() - 0.5; });
+        res = res.slice(0, 50);
+      }
+
+      appState.filtered = res;
+      appState.qIdx = 0;
+      renderQuestion();
+      renderPalette();
+    }
+
+    function renderQuestion() {
+      var qTextEl = document.getElementById('qText');
+      var optsEl = document.getElementById('optionsList');
+      var expEl = document.getElementById('expBox');
+
+      if (appState.filtered.length === 0) {
+        document.getElementById('qNumBadge').textContent = '0 પ્રશ્નો';
+        document.getElementById('qCatBadge').textContent = 'Empty';
+        qTextEl.textContent = 'આ વિભાગમાં હાલ કોઈ પ્રશ્ન મળ્યો નથી. ઉપરથી "બધા પ્રશ્નો" પસંદ કરો.';
+        optsEl.innerHTML = '';
+        expEl.classList.add('hidden');
+        return;
+      }
+
+      var qObj = appState.filtered[appState.qIdx];
+      var chosen = appState.answers[qObj.id];
+      var isBm = appState.bookmarks.indexOf(qObj.id) !== -1;
+
+      document.getElementById('qNumBadge').textContent = 'પ્રશ્ન ' + (appState.qIdx + 1) + ' / ' + appState.filtered.length + ' (Q#' + qObj.id + ')';
+      document.getElementById('qCatBadge').textContent = qObj.cat;
+      qTextEl.textContent = qObj.q;
+
+      var bmBtn = document.getElementById('bmToggleBtn');
+      bmBtn.textContent = isBm ? '⭐ બુકમાર્ક કરેલ' : '☆ બુકમાર્ક';
+      bmBtn.classList.toggle('bookmarked', isBm);
+
+      var letters = ['A', 'B', 'C', 'D'];
+      optsEl.innerHTML = '';
+
+      for (var i = 0; i < qObj.opts.length; i++) {
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        var cls = 'opt-btn';
+        if (chosen !== undefined) {
+          if (i === qObj.a) cls += ' correct';
+          else if (i === chosen) cls += ' wrong';
+          else cls += ' dimmed';
+        }
+        btn.className = cls;
+        btn.setAttribute('data-opt', i);
+        btn.innerHTML = '<span class="opt-letter">' + letters[i] + '</span><span>' + qObj.opts[i] + '</span>';
+        btn.onclick = function () {
+          chooseOption(Number(this.getAttribute('data-opt')));
+        };
+        optsEl.appendChild(btn);
+      }
+
+      if (chosen !== undefined) {
+        var right = chosen === qObj.a;
+        expEl.classList.remove('hidden', 'right', 'wrong');
+        expEl.classList.add(right ? 'right' : 'wrong');
+        document.getElementById('expTitle').textContent = right
+          ? '🎉 સાચો જવાબ!'
+          : '❌ ખોટો જવાબ! સાચો વિકલ્પ (' + letters[qObj.a] + ') ' + qObj.opts[qObj.a] + ' છે.';
+        document.getElementById('expBody').textContent = 'સમજૂતી: ' + qObj.exp;
+      } else {
+        expEl.classList.add('hidden');
+      }
+
+      document.getElementById('prevQBtn').disabled = appState.qIdx === 0;
+      document.getElementById('nextQBtn').disabled = appState.qIdx === appState.filtered.length - 1;
+    }
+
+    function chooseOption(optIdx) {
+      if (appState.filtered.length === 0) return;
+      var qObj = appState.filtered[appState.qIdx];
+      appState.answers[qObj.id] = optIdx;
+      safeSet('seb_ans_v3', appState.answers);
+      refreshStats();
+      renderQuestion();
+      renderPalette();
+    }
+
+    function stepQuestion(delta) {
+      var next = appState.qIdx + delta;
+      if (next >= 0 && next < appState.filtered.length) {
+        appState.qIdx = next;
+        renderQuestion();
+        renderPalette();
+      }
+    }
+
+    function toggleBookmark() {
+      if (appState.filtered.length === 0) return;
+      var id = appState.filtered[appState.qIdx].id;
+      var pos = appState.bookmarks.indexOf(id);
+      if (pos === -1) appState.bookmarks.push(id);
+      else appState.bookmarks.splice(pos, 1);
+      safeSet('seb_bm_v3', appState.bookmarks);
+      refreshStats();
+      renderQuestion();
+    }
+
+    function speakQuestion() {
+      if (appState.filtered.length === 0) return;
+      var text = appState.filtered[appState.qIdx].q.replace(/_____/g, 'blank');
+      speakEnglish(text);
+    }
+
+    function renderPalette() {
+      var grid = document.getElementById('paletteGrid');
+      grid.innerHTML = '';
+      for (var i = 0; i < appState.filtered.length; i++) {
+        var qObj = appState.filtered[i];
+        var ans = appState.answers[qObj.id];
+        var b = document.createElement('button');
+        b.type = 'button';
+        var cls = 'pal-btn';
+        if (ans !== undefined) {
+          cls += (ans === qObj.a) ? ' pal-right' : ' pal-wrong';
+        }
+        if (i === appState.qIdx) cls += ' pal-current';
+        b.className = cls;
+        b.textContent = i + 1;
+        b.setAttribute('data-qi', i);
+        b.onclick = function () {
+          appState.qIdx = Number(this.getAttribute('data-qi'));
+          renderQuestion();
+          renderPalette();
+        };
+        grid.appendChild(b);
+      }
+    }
+
+    function refreshStats() {
+      var keys = Object.keys(appState.answers);
+      var att = keys.length;
+      var cor = 0;
+      var wrg = 0;
+      for (var i = 0; i < keys.length; i++) {
+        var id = Number(keys[i]);
+        var q = ALL_MCQS[id - 1];
+        if (q) {
+          if (appState.answers[id] === q.a) cor++;
+          else wrg++;
+        }
+      }
+      var acc = att > 0 ? Math.round((cor / att) * 100) : 0;
+
+      document.getElementById('statCorrectTop').textContent = cor;
+      document.getElementById('statAccuracyTop').textContent = acc + '%';
+      document.getElementById('statCorrect').textContent = cor;
+      document.getElementById('statAttempted').textContent = att;
+      document.getElementById('wrongCount').textContent = wrg;
+      document.getElementById('bmCount').textContent = appState.bookmarks.length;
+      document.getElementById('bmTopCount').textContent = appState.bookmarks.length;
+    }
+
+    function showMockResult() {
+      var att = 0;
+      var cor = 0;
+      for (var i = 0; i < appState.filtered.length; i++) {
+        var q = appState.filtered[i];
+        if (appState.answers[q.id] !== undefined) {
+          att++;
+          if (appState.answers[q.id] === q.a) cor++;
+        }
+      }
+      var pct = appState.filtered.length > 0 ? Math.round((cor / appState.filtered.length) * 100) : 0;
+      openModal(
+        '📊 મોક ટેસ્ટ પરિણામ (Smart Education Blog)',
+        'કુલ પ્રશ્નો: ' + appState.filtered.length + '\nઉકેલેલા પ્રશ્નો: ' + att + '\nસાચા જવાબો: ' + cor + ' | ખોટા જવાબો: ' + (att - cor) + '\nપરિણામ: ' + pct + '%',
+        '<button type="button" class="nav-btn primary" onclick="closeModal()">સારું</button>'
+      );
+    }
+
+    function askResetProgress() {
+      openModal(
+        '🔄 સ્કોર રીસેટ કરો',
+        'શું તમે ખરેખર તમારા બધા ઉકેલેલા પ્રશ્નો અને સ્કોર રીસેટ કરવા માંગો છો?',
+        '<button type="button" class="nav-btn" onclick="closeModal()">રદ કરો</button>' +
+        '<button type="button" class="nav-btn primary" onclick="doResetProgress()">હા, રીસેટ કરો</button>'
+      );
+    }
+
+    function doResetProgress() {
+      appState.answers = {};
+      safeSet('seb_ans_v3', {});
+      refreshStats();
+      renderQuestion();
+      renderPalette();
+      closeModal();
+    }
+
+    function openModal(title, msg, btnsHtml) {
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalMsg').textContent = msg;
+      document.getElementById('modalBtns').innerHTML = btnsHtml;
+      document.getElementById('modalBackdrop').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('modalBackdrop').classList.add('hidden');
+    }
+
+
+    // =========================================================================
+    // PERSISTENT 5-MINUTE DEMO LOCK SYSTEM (ANTI-REFRESH & MULTI-STORAGE)
+    // =========================================================================
+    var DEMO_DURATION_MS = 5 * 60 * 1000; // 5 Minutes (300,000 ms)
+    var DEMO_STORAGE_KEY = 'seb_eng_grammar_demo_v1';
+    var WA_NUMBER = '918780840386';
+    var WA_PURCHASE_TEXT =
+      'નમસ્તે Smart Education Blog! 🙏\n' +
+      'મેં તમારી *"સંપૂર્ણ અંગ્રેજી ગ્રામર & 400+ MCQ પ્રેક્ટિસ"* ની 5 મિનિટની ફ્રી ડેમો એપ્લિકેશન જોઈ છે. મારે આ સંપૂર્ણ અનલોક એપ્લિકેશન ખરીદવી છે.\n\n' +
+      '📚 *એપ્લિકેશનની મુખ્ય વિશેષતાઓ:*\n' +
+      '• તમામ 23 અંગ્રેજી ગ્રામર પ્રકરણોની ગુજરાતીમાં વિસ્તૃત સમજૂતી\n' +
+      '• 410+ પરીક્ષાલક્ષી MCQ પ્રશ્નો (ગુજરાતી સમજૂતી સાથે)\n' +
+      '• 50-MCQ મોક ટેસ્ટ, બુકમાર્ક અને ખોટા પ્રશ્નોનું રિવિઝન\n' +
+      '• અંગ્રેજી ઉચ્ચાર સાંભળવાની ઓડિયો સુવિધા\n\n' +
+      'કૃપા કરીને પેમેન્ટ અને સંપૂર્ણ અનલોક એપ્લિકેશન મેળવવાની વિગતો મોકલશો.';
+
+    function buildWhatsAppUrl() {
+      return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(WA_PURCHASE_TEXT);
+    }
+
+    function readPersistentDemoState() {
+      var now = Date.now();
+      var startTs = null;
+      var locked = false;
+
+      // 1. Check localStorage
+      try {
+        var rawLocal = window.localStorage.getItem(DEMO_STORAGE_KEY);
+        if (rawLocal) {
+          var parsedL = JSON.parse(rawLocal);
+          if (parsedL && parsedL.start) startTs = Number(parsedL.start);
+          if (parsedL && parsedL.locked) locked = true;
+        }
+      } catch (e) {}
+
+      // 2. Check sessionStorage
+      try {
+        var rawSess = window.sessionStorage.getItem(DEMO_STORAGE_KEY);
+        if (rawSess) {
+          var parsedS = JSON.parse(rawSess);
+          if (parsedS && parsedS.start) {
+            startTs = startTs ? Math.min(startTs, Number(parsedS.start)) : Number(parsedS.start);
+          }
+          if (parsedS && parsedS.locked) locked = true;
+        }
+      } catch (e) {}
+
+      // 3. Check window.name (persists across page reloads even when storage is cleared/blocked)
+      try {
+        if (window.name && window.name.indexOf('SEB_DEMO:') === 0) {
+          var parts = window.name.split(':');
+          var wnStart = Number(parts[1]);
+          if (wnStart > 0) {
+            startTs = startTs ? Math.min(startTs, wnStart) : wnStart;
+          }
+          if (parts[2] === '1') locked = true;
+        }
+      } catch (e) {}
+
+      // 4. Check document.cookie fallback
+      try {
+        var m = document.cookie.match(/(?:^|; )seb_demo_lock=([^;]*)/);
+        if (m && m[1]) {
+          var cParts = decodeURIComponent(m[1]).split(':');
+          var cStart = Number(cParts[0]);
+          if (cStart > 0) {
+            startTs = startTs ? Math.min(startTs, cStart) : cStart;
+          }
+          if (cParts[1] === '1') locked = true;
+        }
+      } catch (e) {}
+
+      if (!startTs || isNaN(startTs) || startTs > now) {
+        startTs = now;
+      }
+
+      if (now - startTs >= DEMO_DURATION_MS) {
+        locked = true;
+      }
+
+      return { start: startTs, locked: locked };
+    }
+
+    function writePersistentDemoState(startTs, locked) {
+      var payload = JSON.stringify({ start: startTs, locked: !!locked });
+      try { window.localStorage.setItem(DEMO_STORAGE_KEY, payload); } catch (e) {}
+      try { window.sessionStorage.setItem(DEMO_STORAGE_KEY, payload); } catch (e) {}
+      try { window.name = 'SEB_DEMO:' + startTs + ':' + (locked ? '1' : '0'); } catch (e) {}
+      try {
+        var exp = new Date(Date.now() + 365 * 24 * 60 * 60 * 1000).toUTCString();
+        document.cookie = 'seb_demo_lock=' + encodeURIComponent(startTs + ':' + (locked ? '1' : '0')) + '; expires=' + exp + '; path=/';
+      } catch (e) {}
+    }
+
+    function activateDemoLock() {
+      var lockEl = document.getElementById('demoLockScreen');
+      var waLink = document.getElementById('waBuyLink');
+      var timerText = document.getElementById('demoTimerText');
+      var timerPill = document.getElementById('demoTimerPill');
+
+      if (waLink) {
+        waLink.href = buildWhatsAppUrl();
+      }
+      if (timerText) timerText.textContent = '00:00';
+      if (timerPill) timerPill.classList.add('urgent');
+
+      if (lockEl) {
+        lockEl.classList.remove('hidden');
+      }
+      // Remove underlying app interactive content from DOM so inspecting or hiding overlay cannot bypass lock
+      var headerEl = document.querySelector('header.app-header');
+      var mainEl = document.querySelector('main');
+      var footerEl = document.querySelector('footer');
+      if (headerEl) headerEl.innerHTML = '';
+      if (mainEl) mainEl.innerHTML = '';
+      if (footerEl) footerEl.innerHTML = '';
+      document.body.style.overflow = 'hidden';
+    }
+
+    function startDemoController() {
+      var state = readPersistentDemoState();
+      writePersistentDemoState(state.start, state.locked);
+
+      var waLink = document.getElementById('waBuyLink');
+      if (waLink) waLink.href = buildWhatsAppUrl();
+
+      if (state.locked) {
+        activateDemoLock();
+        return;
+      }
+
+      var intervalId = setInterval(function () {
+        var current = readPersistentDemoState();
+        var elapsed = Date.now() - current.start;
+        var remaining = DEMO_DURATION_MS - elapsed;
+
+        if (current.locked || remaining <= 0) {
+          clearInterval(intervalId);
+          writePersistentDemoState(current.start, true);
+          activateDemoLock();
+          return;
+        }
+
+        var totalSec = Math.ceil(remaining / 1000);
+        var mins = Math.floor(totalSec / 60);
+        var secs = totalSec % 60;
+        var formatted = (mins < 10 ? '0' : '') + mins + ':' + (secs < 10 ? '0' : '') + secs;
+
+        var timerText = document.getElementById('demoTimerText');
+        var timerPill = document.getElementById('demoTimerPill');
+        if (timerText) timerText.textContent = formatted;
+        if (timerPill && totalSec <= 60) {
+          timerPill.classList.add('urgent');
+        }
+      }, 1000);
+    }
+
+    function bootDemoApp() {
+      var st = readPersistentDemoState();
+      if (st.locked) {
+        writePersistentDemoState(st.start, true);
+        activateDemoLock();
+        return;
+      }
+      initApp();
+      startDemoController();
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', bootDemoApp);
+    } else {
+      bootDemoApp();
+    }
+  </script>
+
+  <!-- ==================== 5-MINUTE PERSISTENT DEMO LOCK OVERLAY ==================== -->
+  <div class="demo-lock-screen hidden" id="demoLockScreen" aria-modal="true" role="dialog">
+    <div class="lock-card">
+      <div class="lock-icon-badge">🔒</div>
+      <div class="lock-brand-tag">Smart Education Blog • સ્માર્ટ એજ્યુકેશન બ્લોગ</div>
+      <h2 class="lock-title">તમારો 5 મિનિટનો ફ્રી ડેમો સમય પૂર્ણ થઈ ગયો છે!</h2>
+      <p class="lock-desc">
+        આ એપ્લિકેશનનો સંપૂર્ણ અને અનલોક (Lifetime Full Access) ઉપયોગ કરવા માટે નીચેના બટન પર ક્લિક કરીને સીધો <strong>WhatsApp</strong> પર મેસેજ કરો.
+      </p>
+
+      <div class="lock-features-box">
+        <div class="lock-features-title">📚 આ સંપૂર્ણ એપ્લિકેશનમાં તમને શું શું મળશે?</div>
+        <ul class="lock-feature-list">
+          <li>✅ <strong>તમામ 23 અંગ્રેજી ગ્રામર પ્રકરણોની વિસ્તૃત સમજૂતી:</strong> Basic Pronouns, To Be/Have/Do, WH Questions, All 12 Tenses, Modal Auxiliaries, If/Unless, તમામ 20 Prepositions, Infinitive &amp; Causal Verbs, Active-Passive Voice, Indefinite Pronouns, Articles (A/An/The), As if, Connectives, Exclamatory, Purpose Clauses, Used to, Degrees, Question Tags અને Direct-Indirect Speech.</li>
+          <li>✅ <strong>410+ પરીક્ષાલક્ષી MCQ પ્રશ્નો (A, B, C, D વિકલ્પો સાથે):</strong> દરેક પ્રશ્નના જવાબ સાથે ગુજરાતીમાં સચોટ સમજૂતી.</li>
+          <li>✅ <strong>50-MCQ રેન્ડમ મોક ટેસ્ટ &amp; સ્કોર ટ્રેકર:</strong> લાઈવ ચોકસાઈ (Accuracy), ખોટા પડેલા પ્રશ્નોનું અલગ રિવિઝન અને બુકમાર્ક સુવિધા.</li>
+          <li>✅ <strong>અંગ્રેજી ઉચ્ચાર સાંભળવાની સુવિધા (🔊 Audio):</strong> દરેક ઉદાહરણ અને પ્રશ્નનો સાચો ઉચ્ચાર સાંભળવાની સુવિધા.</li>
+          <li>✅ <strong>ઓફલાઈન &amp; મોબાઈલ-ફ્રેન્ડલી:</strong> કોઈ પણ જાહેરાત (Ads) વગર GPSC, તલાટી, ક્લાર્ક, PSI, TET/TAT અને ધોરણ 5 થી 12 માટે ઉપયોગી.</li>
+        </ul>
+      </div>
+
+      <a id="waBuyLink" class="wa-buy-btn" href="#" target="_blank" rel="noopener noreferrer">
+        <span>💬 WhatsApp પર ખરીદી માટે મેસેજ કરો</span>
+      </a>
+      <div class="lock-note">
+        નોંધ: ડેમો સમય પૂર્ણ થયા બાદ પેજ રિફ્રેશ કરવાથી પણ આ લોક ખુલશે નહીં. WhatsApp પર પેમેન્ટ કર્યા બાદ તમને સંપૂર્ણ અનલોક એપ્લિકેશન મોકલવામાં આવશે.
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
